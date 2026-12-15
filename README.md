@@ -1,57 +1,76 @@
-# Weight-Space Programming 复现与 ChemXRG 扩展
+# Weight-Space Programming: Reproduction and Transfer
 
-Independent reproduction of selected experiments from MIT CSAIL’s *Sparks of Weight-Space Programming*, with an additional experiment on compiling a structured transformation into neural weights.
+Can a language model improve a neural network by editing its weights directly? Can it build a useful policy from scratch? This project investigates both questions through selected experiments from MIT CSAIL's *Sparks of Weight-Space Programming* and an extension to chemical reaction representation.
 
-**最可靠的结果是公开权重补丁的效果复现。** 在固定运行环境、相同题目及采样参数下，Qwen3.5-0.8B 的 p50c 补丁显著提高了三项任务的准确率。我们还独立构造并测试了 9 个小游戏策略，发现作者的成功案例在不同任务和环境中很难稳定重现。
+**The strongest result is the replay of a published weight edit.** Applying the authors' p50c patch to Qwen3.5-0.8B improved performance on all three benchmarks in our paired evaluation. Whether an independent editor can rediscover a comparably effective patch remains open. Our experiments with small game policies also show how quickly performance can drop when the environment changes.
 
-[原作者实验日志与固定提交](https://github.com/RikiyaT/lm_understand-logs/tree/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f) · [复核方法与证据索引](docs/reproduction.md) · [ChemXRG 扩展](docs/chemxrg.md)
+[Original experiment logs at the pinned revision](https://github.com/RikiyaT/lm_understand-logs/tree/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f) · [Reproduction notes](docs/reproduction.md) · [ChemXRG study](docs/chemxrg.md)
 
-## E8 · 公开补丁能否在本地重复起效？
+The detailed study notes linked here are in Chinese. The tables below summarize the results and limitations in English.
 
-下表是 2026 年 11 月完成的 Gadi 配对实验。分母是回答数。按题目配对抽样 20,000 次，保留同一题的全部回答。区间和提升单位均为百分点。
+## Replaying the Qwen weight edits
 
-| 任务 | 原模型 | p50c | 提升 | 95% 区间 | 作者参考提升 |
+We evaluated the original and patched models on Gadi in November 2026 using the same prompts, sampling settings and hardware configuration. The denominators count generated answers. We sampled four answers per MATH-500 question and two per GSM8K and IFEval question.
+
+| Benchmark | Original | p50c | Gain (pp) | 95% CI (pp) | Authors' gain (pp) |
 |---|---:|---:|---:|---:|---:|
-| [MATH-500](results/e8/MATH_PAIRED_RESULT.json) | 164/2,000 · 8.20% | 1,019/2,000 · 50.95% | **+42.75** | 39.50–46.05 | +40.2 |
-| [GSM8K](results/e8/GSM_PAIRED_RESULT.json) | 329/2,638 · 12.47% | 1,785/2,638 · 67.66% | **+55.19** | 52.96–57.43 | +53.3 |
-| [IFEval 严格整题](results/e8/IFEVAL_PAIRED_RESULT.json) | 246/1,082 · 22.74% | 674/1,082 · 62.29% | **+39.56** | 35.77–43.25 | +41.3 |
+| [MATH-500](results/e8/MATH_PAIRED_RESULT.json) | 164/2,000 (8.20%) | 1,019/2,000 (50.95%) | **+42.75** | 39.50–46.05 | +40.2 |
+| [GSM8K](results/e8/GSM_PAIRED_RESULT.json) | 329/2,638 (12.47%) | 1,785/2,638 (67.66%) | **+55.19** | 52.96–57.43 | +53.3 |
+| [IFEval, strict prompt accuracy](results/e8/IFEVAL_PAIRED_RESULT.json) | 246/1,082 (22.74%) | 674/1,082 (62.29%) | **+39.56** | 35.77–43.25 | +41.3 |
 
-三项提升区间均排除零并覆盖作者报告的差值。p50c 仅改变两个 MLP 投影中的 **130,188 个 BF16 元素**。相比之下，改动约 7,299 万个元素的 p10c 在 MATH-500 上只提高了 5.10 个百分点。不同补丁的编辑内容也不同，因此无法单独归因于修改数量。
+Gains are in percentage points (pp). We used 20,000 paired bootstrap resamples of questions, keeping all answers to each question together. All three intervals exclude zero and contain the corresponding gain reported by the authors.
 
-**保留两条边界。** 早期严格基线对齐在 GSM8K 上失败，后续本地配对比较单独报告。现有记录也不足以证明独立编辑器可以再次找到同一补丁。详见[协议、失败与未完成项](docs/reproduction.md)。
+The p50c patch changed **130,188 BF16 values** across two MLP output projections. The [other published patches](results/e8/AUX_MATH_PAIRED_RESULT.json) changed 72,986,982 values for p10c and 262,144 for p25c, with MATH-500 gains of 5.10 and 6.50 points respectively. The edits also differ in location and content, so these comparisons cannot isolate the effect of edit size.
 
-## 独立编辑与环境迁移
+An earlier [strict baseline check](results/e8/strict-baseline.json) failed on GSM8K. The authors' baseline of 13.8% fell outside our 95% interval of 10.73–13.57%. We retained that failure and evaluated the local paired effects separately. The independent editing study and the full scripted control remain incomplete.
 
-| 实验 | 我们实际做了什么 | 结果 |
-|---|---|---|
-| [E4 · 小车修复](docs/E4_COMPLETE_REPORT_20261105.md) | 重放作者编辑，另做三次无反馈独立编辑，每种重力每策略 1,024 局 | 原重力下作者从 0 提至 1,024 次成功，三次独立修改均为 0。重力提高 20% 后作者修改也为 0 |
-| [E5 · 从零写策略](docs/E5_TRANSFER_REPORT_20261105.md) | 三款 MinAtar 游戏，各三份独立策略，每份在三种随机性下各跑 1,000 局 | 九份策略在动作重复概率提高到 0.25 后全部下降 |
-| [E7 · 迎合识别](results/E7_RELEASE_AUDIT_20261109.json) | 审计作者发布的判断和行为记录 | 三轮纯权重判断各 1/3，第四轮提前停止，使用注意力工具后 3/3。缺少原微调权重，未独立重复 |
-| E1–E3、E6 | 审计可用材料与执行条件 | 未独立重跑，不计入成功项 |
+## Independent edits and transfer
 
-E5 原设置下的平均回报，动作重复概率为 0.1。每行列出全部三次独立尝试。
+### E4 · Repairing a car policy
 
-| 游戏 | 作者策略本地重放 | r1 | r2 | r3 |
+The original policy succeeded in 0 of 1,024 episodes at the default gravity. Replaying the authors' edit raised that to 1,024 of 1,024. **All three independent edits failed in every episode** at the default gravity. With gravity increased by 20%, the authors' edit also failed in all 1,024 episodes. [Episode records and summary](results/e4/)
+
+### E5 · Writing game policies from scratch
+
+An isolated editor wrote three policies per MinAtar game without tools or environment feedback. We evaluated each fixed policy for 1,000 episodes at each of three action repetition probabilities. The table reports mean returns at the original probability of 0.1, including all independent attempts.
+
+| Game | Authors' policy, local replay | Attempt 1 | Attempt 2 | Attempt 3 |
 |---|---:|---:|---:|---:|
 | Breakout | 511.334 | 538.505 | 489.546 | 451.672 |
 | Seaquest | 52.837 | 2.067 | 11.644 | 21.797 |
 | Asterix | 53.341 | 56.188 | 42.992 | 65.529 |
 
-Seaquest 三次都低于作者策略。Breakout 受 10,000 步上限影响。缺少同环境下独立重建的 PPO 基线，因此不能从这些分数推断超越 PPO。编辑器独立样本每款只有三份。
+All nine policies scored lower when the probability of repeating the previous action increased to 0.25. All three Seaquest attempts fell short of the authors' policy under the original setting. The 10,000-step cap affected Breakout scores. With only three independent policies per game and no locally reproduced PPO baseline, we cannot establish a reliable advantage over PPO.
 
-## 扩展实验 · ChemXRG
+[Independent edit instructions](edits/) · [Episode records](results/e5/) · [Transfer comparisons](results/e5/transfer.json)
 
-我们尝试用大模型编写构造器，把已知反应物和产物转换成结构化 DSL 的算法编译为数值网络。该任务不预测未知产物。加入带电芳香原子和 Si 支持后，最大版在两组新留出集分别达到 128/128、64/64。扩大到外部骨架后只通过 **899/1,024（87.79%）**。未映射反应物版本在独立的新专利留出集上通过 **195/256（76.17%）**，使用单独定义的上下文指标。
+### Other experiments
 
-[完整实验演进、数值故障和评分边界](docs/chemxrg.md) · [构造器与数值执行器](reference/chemxrg/) · [逐例结果](results/chemxrg/)
+For [E7, identifying sycophancy](results/E7_RELEASE_AUDIT_20261109.json), we audited the authors' released records. The editor identified one of three model pairs correctly in each of three rounds using weights alone. A fourth round stopped early. With access to attention measurements, the editor identified all three pairs correctly. The original fine-tuned checkpoints were unavailable for an independent replay.
 
-## 本地复核
+For E1–E3 and E6, we reviewed the available materials and execution requirements only.
 
-在仓库根目录运行。Python 3.10+，只需 NumPy，无需 GPU、集群账号或模型 API。
+## Extension to ChemXRG
+
+We used a language model to write a constructor that compiles a transformation algorithm into the weights of a small recurrent network. Given **both the reactants and the observed products**, the network emits a structured reaction description in the ChemXRG domain-specific language. The task tests representation conversion. It does not evaluate prediction of unknown products.
+
+- After adding support for charged aromatic atoms and silicon, the largest model passed **128/128 and 64/64** cases on two new [held-out sets](results/chemxrg/round2.json).
+- On a larger [test of previously unseen molecular scaffolds](results/chemxrg/main.jsonl), strict accuracy fell to **899/1,024 (87.79%)**. A subsequent numerical failure required a separate [repair and evaluation](results/chemxrg/repair.json). The original and repaired results are reported separately.
+- A later model supported unmapped reactant atoms. It passed **195/256 (76.17%)** cases on a [fresh holdout](results/chemxrg/unmapped.json) drawn from distinct patents. This evaluation used a separate metric for unobserved residues, so its scores are not directly comparable with the earlier strict accuracy.
+
+These experiments show that a constructed network can perform a narrowly defined transformation. Generalization to broader inputs and other projects remains an open question.
+
+[Model constructors and runtime](reference/chemxrg/) · [Results by evaluation set](results/chemxrg/)
+
+## Verify the results locally
+
+Run the following commands from the repository root with Python 3.10 or later. The verification requires NumPy and runs on CPU without cluster access or a model API.
 
 ```bash
 python -m pip install -r requirements.txt
 python verify.py
 ```
 
-脚本校验研究文件的 SHA-256，重算五个配对比较及置信区间，核对 E4/E5 共 54,576 条逐局记录，并汇总 ChemXRG 的严格评分、失败与未知项。完整生成和外部评分依赖另见[复现指南](docs/reproduction.md)。本仓库只收录本次 WSP 研究及其 ChemXRG 扩展，AutoTavern 属于另一项工作。
+The script checks [file hashes](SHA256SUMS), recomputes five paired benchmark comparisons and their confidence intervals, verifies 54,576 game episode records including repeated controls, and counts passes, failures and unscored cases for the main ChemXRG evaluations.
+
+Verification uses stored scores and episode records. Full generation and scoring require the original models, datasets, environments and external evaluators. The [reference scripts](reference/wsp/) retain their original research interfaces. The repository excludes model binaries, full model conversations and raw reaction datasets.
