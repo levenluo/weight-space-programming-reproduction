@@ -1,0 +1,33 @@
+{
+  "status": "FROZEN",
+  "branch": "GADI_LOCAL_PAIRED_V1",
+  "arms": [
+    "base",
+    "p50c"
+  ],
+  "task": "gsm8k",
+  "problems_per_arm": 1319,
+  "samples_per_problem": 2,
+  "shards": 10,
+  "ordering": "rows[shard::10], independent process/engine seed 0 per shard, matching historical harness",
+  "pilot_responses_reused": false,
+  "runner_sha256": "624bb71d55fc3dc5c23e1202a7d24561b41aad60ee721293278743bfb83dae2b",
+  "pilot_verification_sha256": "88d1d4ee2911800ec2a48f76f4d898668e85c293c6bd74c0f73f7017ecfc00a5",
+  "A1_cap_gpu_hours": 100,
+  "A1_used_gpu_hours": 67.36028888888889,
+  "reserved_gpu_hours": 12,
+  "remaining_unreserved_gpu_hours": 20.63971111111111,
+  "walltime_per_arm_hours": 6,
+  "ngpus_per_job": 1,
+  "cost_estimate": "MATH-500 measured 2.64h base/1.93h p50c for 2000 samples. GSM8K 2638 samples estimates 3.5h/2.6h if same token length; reserve 6h each; revise only from real shard progress.",
+  "success_criteria": "Paired question bootstrap 20000 seed 20261104; CI excludes zero and contains author +0.533 = effect reproduced; excludes zero but not author effect = PARTIAL_DIRECTION; otherwise NEGATIVE. Preserve original strict FAIL.",
+  "remaining_scope": [
+    "GSM8K",
+    "IFEval",
+    "p10c/p25c MATH-500",
+    "five independent edits",
+    "S0",
+    "Gemma negative-result checks"
+  ],
+  "no_threshold_selection_from_pilot": true
+}

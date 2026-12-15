@@ -1,0 +1,129 @@
+{
+  "status": "REGRESSION_AND_FRESH_HOLDOUT_COMPLETE_AUDITED",
+  "profile": "observed-product-with-unmapped-context/1",
+  "cohorts": {
+    "regression476": {
+      "n": 476,
+      "passed": 345,
+      "failed": 131,
+      "unknown": 0,
+      "generated": 369,
+      "status_counts": {
+        "OBSERVED_PRODUCT_CONTEXT_PASS": 345,
+        "MODEL_REFUSAL": 107,
+        "OUTPUT_FAILED": 24
+      },
+      "error_codes": {
+        "MODEL_REFUSAL": 107,
+        "candidate.initial_bonds": 24
+      },
+      "original_closed_strict_pass": 0,
+      "original_closed_unknown": 476,
+      "preserved_h_pass": 0,
+      "preserved_h_unknown": 369,
+      "descriptive_input_slices": {
+        "stereo": {
+          "n": 103,
+          "passed": 0,
+          "failed": 103,
+          "unknown": 0
+        },
+        "non_stereo": {
+          "n": 373,
+          "passed": 345,
+          "failed": 28,
+          "unknown": 0
+        },
+        "silicon": {
+          "n": 12,
+          "passed": 9,
+          "failed": 3,
+          "unknown": 0
+        },
+        "charged_aromatic": {
+          "n": 4,
+          "passed": 3,
+          "failed": 1,
+          "unknown": 0
+        },
+        "over_capacity": {
+          "n": 0,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "fresh_holdout256": {
+      "n": 256,
+      "passed": 195,
+      "failed": 61,
+      "unknown": 0,
+      "generated": 205,
+      "status_counts": {
+        "OBSERVED_PRODUCT_CONTEXT_PASS": 195,
+        "OUTPUT_FAILED": 10,
+        "MODEL_REFUSAL": 51
+      },
+      "error_codes": {
+        "candidate.initial_bonds": 10,
+        "MODEL_REFUSAL": 51
+      },
+      "original_closed_strict_pass": 0,
+      "original_closed_unknown": 256,
+      "preserved_h_pass": 0,
+      "preserved_h_unknown": 205,
+      "descriptive_input_slices": {
+        "stereo": {
+          "n": 46,
+          "passed": 0,
+          "failed": 46,
+          "unknown": 0
+        },
+        "non_stereo": {
+          "n": 210,
+          "passed": 195,
+          "failed": 15,
+          "unknown": 0
+        },
+        "silicon": {
+          "n": 2,
+          "passed": 1,
+          "failed": 1,
+          "unknown": 0
+        },
+        "charged_aromatic": {
+          "n": 0,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 0
+        },
+        "over_capacity": {
+          "n": 1,
+          "passed": 0,
+          "failed": 1,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "measured_old_model_regression_pass": 0,
+  "old_regression_n": 476,
+  "fresh_disjointness": {
+    "recorded_reaction_identities": true,
+    "source_patents": true,
+    "unique_patents": 256,
+    "not_global_pretraining_disjointness": true
+  },
+  "model_size_comparison": {
+    "old_parameters": 20784794,
+    "new_parameters": 23620879,
+    "increase_percent": 13.644999320176087,
+    "old_result_sha256": "13011c491dd51e48c94c5a802508b55be236e9e13f017d2cdd448a1019e0175a",
+    "same_parameter_count": false
+  },
+  "actual_gpu_hours": 4.113611111111111,
+  "model_freeze_sha256": "3b8948c1a96f33a081399cbf42f96151ef2f83b8da1b01dde3989cdd732cfa05",
+  "selection_sha256": "f6c5980a4ade380bf73c8cd9367d82954328d554b450c8b20f495092e76af123",
+  "source_sha256": "e6783fbde6faab8ca92440b89f900a742bbf851e1e3f7a07301276ec53d814ac"
+}

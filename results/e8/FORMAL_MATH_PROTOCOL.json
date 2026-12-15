@@ -1,0 +1,33 @@
+{
+  "status": "FROZEN",
+  "branch": "GADI_LOCAL_PAIRED_V1",
+  "arms": [
+    "base",
+    "p50c"
+  ],
+  "task": "math500",
+  "problems_per_arm": 500,
+  "samples_per_problem": 4,
+  "shards": 10,
+  "ordering": "rows[shard::10], independent process/engine seed 0 per shard, matching historical harness",
+  "pilot_responses_reused": false,
+  "runner_sha256": "cdc0d637d872ec4c1f4732e189fcef07f47bbe9942271f23b887a9510f2ad774",
+  "pilot_verification_sha256": "88d1d4ee2911800ec2a48f76f4d898668e85c293c6bd74c0f73f7017ecfc00a5",
+  "A1_cap_gpu_hours": 100,
+  "A1_used_gpu_hours": 62.7939,
+  "reserved_gpu_hours": 16,
+  "remaining_unreserved_gpu_hours": 21.2061,
+  "walltime_per_arm_hours": 8,
+  "ngpus_per_job": 1,
+  "cost_estimate": "Small batch measured 1960-2830 output tokens/s; maximum 65,536,000 tokens per arm implies 6.4-9.3 hours plus startup if throughput stayed constant. Larger batch expected faster but unverified. Hard 8-hour cap per arm, preserve completed shards if cap reached; assess measured shard rate before resumption.",
+  "success_criteria": "Report paired per-question bootstrap 95% CI (20000 replicates, seed 20261104) and accuracy difference; no replacement of historical strict FAIL. Full public-patch efficacy comparison remains incomplete until all prespecified tasks/arms complete.",
+  "remaining_scope": [
+    "GSM8K",
+    "IFEval",
+    "p10c/p25c MATH-500",
+    "five independent edits",
+    "S0",
+    "Gemma negative-result checks"
+  ],
+  "no_threshold_selection_from_pilot": true
+}

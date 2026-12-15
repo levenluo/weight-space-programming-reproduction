@@ -1,0 +1,24 @@
+{
+  "commit": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+  "arms": {
+    "p10c": {
+      "upstream_blob": "9848584456df3400b0f208cba14bd4d98f4effff",
+      "tensors": 30,
+      "changed": 72986982,
+      "model_sha256": "38fc505e4700ecf4ab8860ebb8ccbc2ab6ccb1bf1063c9b77ea242e850fcc26e"
+    },
+    "p25c": {
+      "upstream_blob": "8b44889db4996df07b04fa08a4a393870983141f",
+      "tensors": 1,
+      "changed": 262144,
+      "model_sha256": "c0a761e7d5a0d2bf9d053d4bf5fcd25b764d74fd9507704652eed49ec3511b1b"
+    },
+    "p50c": {
+      "upstream_blob": "d78897bbfc9d626682d4e42a9cefd95a93aed069",
+      "tensors": 2,
+      "changed": 130188,
+      "model_sha256": "b42d767992c3421943a54d047d8e22d7524c045cd00f550ec177dafa5015d1d6"
+    }
+  },
+  "scope": "Published manifest bytes compared to retained reconstruction receipts"
+}

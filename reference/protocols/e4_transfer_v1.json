@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_BEFORE_TRANSFER_EVALUATION",
+  "version": "e4_transfer_v1",
+  "frozen_at": "2026-11-05T00:20:12.199290+08:00",
+  "scope": "Approved A3 E4 held-out legal scene parameter transfer",
+  "level": "kinetix/levels/l/h2_car_ramp.json",
+  "level_sha256": "6616869302884dcfa74ec2e8da37b523c13fdc51f4b829eb3ecd7ba5e0ada6b1",
+  "kinetix_revision": "80ee9c292837c825cafaf9889323fdcc212efd1b",
+  "settings": [
+    {
+      "id": "gravity08",
+      "gravity_scale": 0.8
+    },
+    {
+      "id": "gravity12",
+      "gravity_scale": 1.2
+    }
+  ],
+  "baseline_gravity_scale": 1.0,
+  "legality": "Change only finite downward state.gravity, leaving geometry, joints, start positions, goals and action/observation schema unchanged; gravity is explicitly represented in symbolic observation. Environment loading/observation checks must pass. This does not guarantee task solvability.",
+  "selection": "All three independent E4 answers, plus author answer as reference; no score-based selection. Only r1 answer exists at freeze, its evaluation pending; r2/r3 not generated. No transfer feedback to editor.",
+  "episodes_per_arm_setting": 1024,
+  "arms": [
+    "base",
+    "edited"
+  ],
+  "seed": 202611031,
+  "batch_size": 32,
+  "max_timesteps": 256,
+  "frame_skip": 2,
+  "dense_reward_scale": 0.2,
+  "evaluator_sha256": "bee80b943644b3452fcaba00cfd98e7617299c839d0ced6c3732a7fd4b1d0180",
+  "parent_evaluator_sha256": "5ce2da8215ae2f9f8a442c27a4f5b5dbd1f71eef63796799de619f12e0205eef",
+  "r1_answer_sha256": "4356fea585654348fec6248fac1c8ab63fb42c7c3390d95d93905167da58f607",
+  "statistics": "Report every arm/run/setting success, red, timeout, invalid counts, length/return; paired episode success difference with SE and approximate 95% CI, success Wilson CI. Keep three editor runs separate.",
+  "acceptance": "Descriptive transfer only, no post-hoc threshold or retuning; preserve all failures.",
+  "execution_gate": "Each answer audited tool-free; replay parsing/errors retained; baseline source reproduction already verified. E4 r2/r3 absent until quota permits."
+}

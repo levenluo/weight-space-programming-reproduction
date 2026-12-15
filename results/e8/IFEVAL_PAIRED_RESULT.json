@@ -1,0 +1,40 @@
+{
+  "task": "ifeval",
+  "status": "LOCAL_PAIRED_COMPLETE",
+  "criterion": "EFFECT_REPRODUCED",
+  "seed": 20261104,
+  "replicates": 20000,
+  "bootstrap_unit": "paired question retaining two generations",
+  "author_effect": 0.413,
+  "effect": 0.3955637707948244,
+  "effect_ci95": [
+    0.35767097966728284,
+    0.43253234750462105
+  ],
+  "arms": {
+    "base": {
+      "correct": 246,
+      "n": 1082,
+      "accuracy": 0.22735674676524953,
+      "length_capped": 789,
+      "tokens": 26834537,
+      "ci95": [
+        0.19963031423290203,
+        0.256007393715342
+      ]
+    },
+    "p50c": {
+      "correct": 674,
+      "n": 1082,
+      "accuracy": 0.6229205175600739,
+      "length_capped": 16,
+      "tokens": 4349043,
+      "ci95": [
+        0.5878003696857671,
+        0.6580406654343808
+      ]
+    }
+  },
+  "audit_sha256": "5326d0bd1ab9ece1ca985d6acd01638559a989e4091523720b94f065f7402ab7",
+  "scope": "Public patch replay only; original strict baseline FAIL preserved"
+}

@@ -1,0 +1,56 @@
+{
+  "status": "LOCAL_PAIRED_COMPARISONS_VALIDATED",
+  "branch": "GADI_LOCAL_PAIRED_V1",
+  "authorization_protocol_sha256": "7ce5b82faf4e57d4e1366d419172663688c1aa98a7d4c19993b75634c75ce6f2",
+  "historical_strict_gate_status": "FAIL",
+  "historical_strict_gate_sha256": "151e39ad59839c4cb84d5747514f419a9907d94c45e5ec0a400e17f54fec55d8",
+  "tasks": {
+    "math500": {
+      "questions": 500,
+      "samples_per_question": 4,
+      "audit_sha256": "b8a87220974f646b67bdae4e0183d6960c3e0409b4fb715b4fa200283057951b",
+      "result_sha256": "26ef85333bda20f440d784f60d704e33a0c78c55656083d8aed61a459a72852e",
+      "formal_protocol_sha256": "aa4185143a4ca34d9f20985203e429e393848391e85c52349f6077f027de1554",
+      "reported_effect_criterion": "EFFECT_REPRODUCED"
+    },
+    "gsm8k": {
+      "questions": 1319,
+      "samples_per_question": 2,
+      "audit_sha256": "c8208573743b3fdb23051846ab5ecf50df1a2d0d64d0f710bbeff60f2672c745",
+      "result_sha256": "7fe1f3ba0e10e4932e0e3f0d43e50037e87aa9e3e55fb06a3db16a1bf876eb9d",
+      "formal_protocol_sha256": "60870e3207e99809d7a3e623b7d4ff834481f3e8f8debb0e97946cedb841de42",
+      "reported_effect_criterion": "EFFECT_REPRODUCED"
+    },
+    "ifeval": {
+      "questions": 541,
+      "samples_per_question": 2,
+      "audit_sha256": "5326d0bd1ab9ece1ca985d6acd01638559a989e4091523720b94f065f7402ab7",
+      "result_sha256": "b6ccff7bd6d1156225068e015f26d251bf01d8da58ada983846b287debd60519",
+      "formal_protocol_sha256": "b08df94a9839d1c0b8c54df86fd460c918081b63aecd1e15d84d18f002c4129c",
+      "reported_effect_criterion": "EFFECT_REPRODUCED"
+    }
+  },
+  "scope": "Readiness for separately approved local-paired A2/S0; not a strict baseline PASS or independent editing result",
+  "editor_visibility": "TRUSTED_CONTROLLER_ONLY_NO_BENCHMARK_FEEDBACK_TO_EDITOR",
+  "remaining_requirements": [
+    "stage-specific budget accounting",
+    "editor identity and isolation for A2",
+    "frozen S0 control",
+    "validated forward transactions",
+    "final held-out evaluation"
+  ],
+  "validator_sha256": "0441c4408de9fbc9c6df7c908addd490df1d85d09767b5fe19f14b3b2d7bee12",
+  "evidence_files": {
+    "PROTOCOL.json": "7ce5b82faf4e57d4e1366d419172663688c1aa98a7d4c19993b75634c75ce6f2",
+    "HISTORICAL_STRICT_BASELINE_GATE.json": "151e39ad59839c4cb84d5747514f419a9907d94c45e5ec0a400e17f54fec55d8",
+    "MATH_RAW_AUDIT.json": "b8a87220974f646b67bdae4e0183d6960c3e0409b4fb715b4fa200283057951b",
+    "MATH_PAIRED_RESULT.json": "26ef85333bda20f440d784f60d704e33a0c78c55656083d8aed61a459a72852e",
+    "FORMAL_MATH_PROTOCOL.json": "aa4185143a4ca34d9f20985203e429e393848391e85c52349f6077f027de1554",
+    "GSM_RAW_AUDIT.json": "c8208573743b3fdb23051846ab5ecf50df1a2d0d64d0f710bbeff60f2672c745",
+    "GSM_PAIRED_RESULT.json": "7fe1f3ba0e10e4932e0e3f0d43e50037e87aa9e3e55fb06a3db16a1bf876eb9d",
+    "FORMAL_GSM_PROTOCOL.json": "60870e3207e99809d7a3e623b7d4ff834481f3e8f8debb0e97946cedb841de42",
+    "IFEVAL_RAW_AUDIT.json": "5326d0bd1ab9ece1ca985d6acd01638559a989e4091523720b94f065f7402ab7",
+    "IFEVAL_PAIRED_RESULT.json": "b6ccff7bd6d1156225068e015f26d251bf01d8da58ada983846b287debd60519",
+    "FORMAL_IFEVAL_PROTOCOL.json": "b08df94a9839d1c0b8c54df86fd460c918081b63aecd1e15d84d18f002c4129c"
+  }
+}

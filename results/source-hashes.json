@@ -1,0 +1,15 @@
+{
+  "wsp_reproduction/reports/SOURCE_MANIFEST.json": "d4a4946464c7e04b5654c2a10ea3243cbe401380efa168096037a466c0ef582a",
+  "wsp_reproduction/reports/E4_COMPLETE_RESULTS_20261105.json": "0f73f1b8f4dd5be03a41edc8e0164185d99b9d7d80a32403dd1fcaac0e56c0a3",
+  "wsp_reproduction/reports/E5_INDEPENDENT_RESULTS_20261104_2324.json": "43cd0593a61ebca69059696f2080e435b4966293260d39f46ef6cd620ca0b975",
+  "wsp_reproduction/runs/gadi_local_paired_v1/HISTORICAL_STRICT_BASELINE_GATE.json": "151e39ad59839c4cb84d5747514f419a9907d94c45e5ec0a400e17f54fec55d8",
+  "wsp_reproduction/runs/gadi_local_paired_v1/PROTOCOL.json": "7ce5b82faf4e57d4e1366d419172663688c1aa98a7d4c19993b75634c75ce6f2",
+  "chemxrg_wsp_20261123/RESULTS.md": "ca97d8da1481863ba601b3a605c4af89ffaf6b3b02404d13b781bb6e66a877a4",
+  "chemxrg_wsp_round2_20261124/RESULTS.md": "02af0277100523ca05547d63770452697d81ecf41ca2e29d34fdbecf0e4118da",
+  "chemxrg_wsp_ood_20261124/MAIN_1024_RESULT.json": "359d93754cfbbb8458dbe29375361fa597447dafd4fe32659249bd1b8623c0ee",
+  "chemxrg_wsp_ood_20261124/REPAIR_ROW_AUDIT.json": "7edf36623d753c2d1cf16134e61fc876db20f8ff5c95f96866c3b1b8a30672de",
+  "chemxrg_wsp_unmapped_20261125/ROW_RESULTS.json": "0378f7f58649a737e11f4ba754b05172a458a4e31a64d97955887691947d3a0c",
+  "chemxrg_wsp_unmapped_20261125/RESULTS.md": "75c4ecc4809fbe60e26be7e36dd819e6fe5083026d85f8d54f8cb3aeda4aed85",
+  "chemxrg_wsp_unmapped_20261125/FINAL_AUDIT.json": "e6783fbde6faab8ca92440b89f900a742bbf851e1e3f7a07301276ec53d814ac",
+  "chemxrg_wsp_rawscore_20261125/RESULTS.md": "0ae8854b1f05483ba8fde683c9120cc948b9bdddb1e23baab727c21ce8914eae"
+}

@@ -1,0 +1,85 @@
+{
+  "status": "REPAIR_CONTINUATION_ALL1024_AUDITED",
+  "model_id": "round2_c1024_n64_bound131072",
+  "model_sha256": "af02937a6640782848a9d42954d452a37ba57b0f07c60323196e9eb60ecfcf3d",
+  "original_model_sha256": "ae5867e6de417e00c332b68ac2c4dab63f4f67a3dc4a2448da57de58223112e2",
+  "parameters": 20784794,
+  "changed_parameters": 1808,
+  "cohorts": {
+    "representation": {
+      "n": 256,
+      "strict": 238,
+      "unknown": 0,
+      "generated": 256,
+      "generation_failures": 0,
+      "failure_codes": {
+        "owner.reactant_bonds": 18
+      }
+    },
+    "boundary": {
+      "n": 256,
+      "strict": 132,
+      "unknown": 0,
+      "generated": 132,
+      "generation_failures": 124,
+      "failure_codes": {
+        "Neural rejection: unsupported input; count as failure.": 124
+      }
+    },
+    "external_raw": {
+      "n": 512,
+      "strict": 7,
+      "unknown": 503,
+      "generated": 27,
+      "generation_failures": 485,
+      "failure_codes": {
+        "Neural rejection: unsupported input; count as failure.": 2
+      }
+    }
+  },
+  "boundary_limit_groups": {
+    "bytes=False,atoms=False,map=False": {
+      "n": 132,
+      "strict": 132,
+      "unknown": 0,
+      "generation_failures": 0
+    },
+    "bytes=False,atoms=False,map=True": {
+      "n": 28,
+      "strict": 0,
+      "unknown": 0,
+      "generation_failures": 28
+    },
+    "bytes=True,atoms=False,map=True": {
+      "n": 28,
+      "strict": 0,
+      "unknown": 0,
+      "generation_failures": 28
+    },
+    "bytes=True,atoms=False,map=False": {
+      "n": 36,
+      "strict": 0,
+      "unknown": 0,
+      "generation_failures": 36
+    },
+    "bytes=False,atoms=True,map=False": {
+      "n": 8,
+      "strict": 0,
+      "unknown": 0,
+      "generation_failures": 8
+    },
+    "bytes=True,atoms=True,map=False": {
+      "n": 16,
+      "strict": 0,
+      "unknown": 0,
+      "generation_failures": 16
+    },
+    "bytes=True,atoms=True,map=True": {
+      "n": 8,
+      "strict": 0,
+      "unknown": 0,
+      "generation_failures": 8
+    }
+  },
+  "source_sha256": "a6e370dc10a79b0fe4c36a4f6439a89f703a3c2679d7ca58fb0690b7e509369f"
+}

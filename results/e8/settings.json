@@ -1,0 +1,32 @@
+{
+  "branch": "GADI_LOCAL_PAIRED_V1",
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "source_revision": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 32768,
+    "seed": 0
+  },
+  "samples_per_problem": {
+    "math500": 4,
+    "gsm8k": 2,
+    "ifeval": 2
+  },
+  "packages": {
+    "torch": "2.14.0",
+    "transformers": "5.20.2",
+    "vllm": "0.33.0",
+    "math-verify": "0.9.0"
+  },
+  "device": "H200",
+  "ngpus": 1,
+  "dtype": "bfloat16",
+  "thinking": true,
+  "max_model_len": 34816,
+  "max_num_seqs": 32,
+  "gpu_memory_utilization": 0.75,
+  "torch_runtime_version": "2.14.0+cu130"
+}

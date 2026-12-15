@@ -1,0 +1,394 @@
+{
+  "status": "ALL_TRANSFER_RESULTS_VERIFIED",
+  "protocol_sha256": "3db2d0e9b30b61adae6ce6b35d739616a4042a33a25f4dc1f0ea331c97939225",
+  "network_setting_pairs": 18,
+  "rows": [
+    {
+      "id": "e5_asterix_r1",
+      "game": "asterix",
+      "repetition": 1,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 63.498,
+      "se": 0.8435422689821535,
+      "baseline_mean": 56.188,
+      "paired_difference": 7.31,
+      "paired_se": 1.0328197406210906,
+      "paired_approx95": [
+        5.285673308382663,
+        9.334326691617337
+      ],
+      "capped": 0,
+      "episodes_sha256": "5954b3e04a79cda546a376c1258abfe6195481003876d094442814b50afecfb6"
+    },
+    {
+      "id": "e5_asterix_r1",
+      "game": "asterix",
+      "repetition": 1,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 33.399,
+      "se": 0.6762330146407303,
+      "baseline_mean": 56.188,
+      "paired_difference": -22.789,
+      "paired_se": 0.9900265812752866,
+      "paired_approx95": [
+        -24.729452099299564,
+        -20.84854790070044
+      ],
+      "capped": 0,
+      "episodes_sha256": "ba31c62eb72a124becd281287f135da80060acb6b1889607c8e25cb9ffe8f28f"
+    },
+    {
+      "id": "e5_asterix_r2",
+      "game": "asterix",
+      "repetition": 2,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 46.076,
+      "se": 0.5888879460585121,
+      "baseline_mean": 42.992,
+      "paired_difference": 3.084,
+      "paired_se": 0.6242055563486891,
+      "paired_approx95": [
+        1.8605571095565694,
+        4.307442890443431
+      ],
+      "capped": 0,
+      "episodes_sha256": "15609a365872e11e81fef2aa583e9a70d9e76db6068cf8371de7a5d60dac98f5"
+    },
+    {
+      "id": "e5_asterix_r2",
+      "game": "asterix",
+      "repetition": 2,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 31.21,
+      "se": 0.5152779943015338,
+      "baseline_mean": 42.992,
+      "paired_difference": -11.782,
+      "paired_se": 0.650539528143892,
+      "paired_approx95": [
+        -13.05705747516203,
+        -10.50694252483797
+      ],
+      "capped": 0,
+      "episodes_sha256": "3c76046349fff301dfa1a450bd20408806e46c62a6ddf92972acd75476563681"
+    },
+    {
+      "id": "e5_asterix_r3",
+      "game": "asterix",
+      "repetition": 3,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 92.012,
+      "se": 1.7718858415359144,
+      "baseline_mean": 65.529,
+      "paired_difference": 26.483,
+      "paired_se": 1.9329609538345696,
+      "paired_approx95": [
+        22.694396530484244,
+        30.271603469515757
+      ],
+      "capped": 0,
+      "episodes_sha256": "b347967609139bb231af474db93fcc22cb72c88ee0a1332e75a0d5ca1b2f1dd8"
+    },
+    {
+      "id": "e5_asterix_r3",
+      "game": "asterix",
+      "repetition": 3,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 40.146,
+      "se": 0.759496885786584,
+      "baseline_mean": 65.529,
+      "paired_difference": -25.383,
+      "paired_se": 1.212801384480657,
+      "paired_approx95": [
+        -27.760090713582088,
+        -23.00590928641791
+      ],
+      "capped": 0,
+      "episodes_sha256": "bdf3df32c727c104e123dfc8fc979463e558444b9b4d2613bc005dee782d27a9"
+    },
+    {
+      "id": "e5_breakout_r1",
+      "game": "breakout",
+      "repetition": 1,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 834.0,
+      "se": 0.0,
+      "baseline_mean": 538.505,
+      "paired_difference": 295.495,
+      "paired_se": 7.403326361590189,
+      "paired_approx95": [
+        280.98448033128324,
+        310.0055196687168
+      ],
+      "capped": 1000,
+      "episodes_sha256": "ff4681c1af11aee3ed6c0434fe56f3845950ed8141187752ceda49a05a9b82d5"
+    },
+    {
+      "id": "e5_breakout_r1",
+      "game": "breakout",
+      "repetition": 1,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 97.466,
+      "se": 3.191075023217693,
+      "baseline_mean": 538.505,
+      "paired_difference": -441.039,
+      "paired_se": 7.99650208056776,
+      "paired_approx95": [
+        -456.7121440779128,
+        -425.3658559220872
+      ],
+      "capped": 3,
+      "episodes_sha256": "d025f00bc771bf2528585991495112390453637fc0696d2c12b5d3c1a0105c2b"
+    },
+    {
+      "id": "e5_breakout_r2",
+      "game": "breakout",
+      "repetition": 2,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 639.653,
+      "se": 0.8382811618462545,
+      "baseline_mean": 489.546,
+      "paired_difference": 150.107,
+      "paired_se": 5.735496444988043,
+      "paired_approx95": [
+        138.86542696782342,
+        161.34857303217657
+      ],
+      "capped": 1000,
+      "episodes_sha256": "882726fabfb9b2e5b1c220952e603849ff54432836857cdc0e6306c60f769dc4"
+    },
+    {
+      "id": "e5_breakout_r2",
+      "game": "breakout",
+      "repetition": 2,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 139.491,
+      "se": 4.311417195915658,
+      "baseline_mean": 489.546,
+      "paired_difference": -350.055,
+      "paired_se": 7.023896575128232,
+      "paired_approx95": [
+        -363.82183728725136,
+        -336.28816271274866
+      ],
+      "capped": 22,
+      "episodes_sha256": "227f6c770ee3f70afc67eaeea0321c9d444c757dc7e57bf62cd118b135e36a9f"
+    },
+    {
+      "id": "e5_breakout_r3",
+      "game": "breakout",
+      "repetition": 3,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 834.0,
+      "se": 0.0,
+      "baseline_mean": 451.672,
+      "paired_difference": 382.328,
+      "paired_se": 9.376584172647668,
+      "paired_approx95": [
+        363.94989502161053,
+        400.7061049783894
+      ],
+      "capped": 1000,
+      "episodes_sha256": "ff4681c1af11aee3ed6c0434fe56f3845950ed8141187752ceda49a05a9b82d5"
+    },
+    {
+      "id": "e5_breakout_r3",
+      "game": "breakout",
+      "repetition": 3,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 49.319,
+      "se": 1.5155474664698307,
+      "baseline_mean": 451.672,
+      "paired_difference": -402.353,
+      "paired_se": 9.36550538316444,
+      "paired_approx95": [
+        -420.7093905510023,
+        -383.99660944899773
+      ],
+      "capped": 0,
+      "episodes_sha256": "c99bf1bf1a895a873e438f1365f22363c4792b65dec365afa331f1743d0538ea"
+    },
+    {
+      "id": "e5_seaquest_r1",
+      "game": "seaquest",
+      "repetition": 1,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 3.419,
+      "se": 0.10630493751345578,
+      "baseline_mean": 2.067,
+      "paired_difference": 1.352,
+      "paired_se": 0.09896408383797572,
+      "paired_approx95": [
+        1.1580303956775677,
+        1.5459696043224325
+      ],
+      "capped": 0,
+      "episodes_sha256": "f507e0ee04d35a3efce72e6747827583a9a63fda7a7e20ca88c18236e1f0a73c"
+    },
+    {
+      "id": "e5_seaquest_r1",
+      "game": "seaquest",
+      "repetition": 1,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 1.498,
+      "se": 0.04454189017071436,
+      "baseline_mean": 2.067,
+      "paired_difference": -0.569,
+      "paired_se": 0.05184522086872547,
+      "paired_approx95": [
+        -0.6706166329027019,
+        -0.467383367097298
+      ],
+      "capped": 0,
+      "episodes_sha256": "e4aa8d8249e8e1bca8a4f2847c5d3764eba7210923113d5f15b31e5c59f57a79"
+    },
+    {
+      "id": "e5_seaquest_r2",
+      "game": "seaquest",
+      "repetition": 2,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 28.521,
+      "se": 0.5306403095677317,
+      "baseline_mean": 11.644,
+      "paired_difference": 16.877,
+      "paired_se": 0.6073852054403267,
+      "paired_approx95": [
+        15.686524997336958,
+        18.067475002663038
+      ],
+      "capped": 0,
+      "episodes_sha256": "be9555d2a92aa5826717d3dcae98381f875405f3c054941862a2da33f63a38fa"
+    },
+    {
+      "id": "e5_seaquest_r2",
+      "game": "seaquest",
+      "repetition": 2,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 3.569,
+      "se": 0.13336050398833993,
+      "baseline_mean": 11.644,
+      "paired_difference": -8.075,
+      "paired_se": 0.3652489312534422,
+      "paired_approx95": [
+        -8.790887905256746,
+        -7.359112094743253
+      ],
+      "capped": 0,
+      "episodes_sha256": "da1d99dcc3bf9ed768ca6c4a8b724de3fad21196b0a35c913b696bd1483cb18b"
+    },
+    {
+      "id": "e5_seaquest_r3",
+      "game": "seaquest",
+      "repetition": 3,
+      "setting": "sticky0",
+      "sticky_action_prob": 0.0,
+      "mean": 95.45,
+      "se": 1.330535916774074,
+      "baseline_mean": 21.797,
+      "paired_difference": 73.653,
+      "paired_se": 1.422091746666134,
+      "paired_approx95": [
+        70.86570017653439,
+        76.44029982346562
+      ],
+      "capped": 0,
+      "episodes_sha256": "ef655ad0878831c84d9f95442d45579dfc860ee28f91d56363c3fa3db6c0bac2"
+    },
+    {
+      "id": "e5_seaquest_r3",
+      "game": "seaquest",
+      "repetition": 3,
+      "setting": "sticky025",
+      "sticky_action_prob": 0.25,
+      "mean": 9.289,
+      "se": 0.3103736632042268,
+      "baseline_mean": 21.797,
+      "paired_difference": -12.508,
+      "paired_se": 0.7221616532698572,
+      "paired_approx95": [
+        -13.923436840408918,
+        -11.09256315959108
+      ],
+      "capped": 0,
+      "episodes_sha256": "62a70592b00c73cdbec718f4101e3eae268a2c6c86ae283b4d38d2e3e9688d07"
+    }
+  ],
+  "across_editors": [
+    {
+      "game": "breakout",
+      "setting": "sticky0",
+      "editor_runs": 3,
+      "descriptive_mean": 769.2176666666667,
+      "range": [
+        639.653,
+        834.0
+      ]
+    },
+    {
+      "game": "breakout",
+      "setting": "sticky025",
+      "editor_runs": 3,
+      "descriptive_mean": 95.42533333333334,
+      "range": [
+        49.319,
+        139.491
+      ]
+    },
+    {
+      "game": "seaquest",
+      "setting": "sticky0",
+      "editor_runs": 3,
+      "descriptive_mean": 42.46333333333333,
+      "range": [
+        3.419,
+        95.45
+      ]
+    },
+    {
+      "game": "seaquest",
+      "setting": "sticky025",
+      "editor_runs": 3,
+      "descriptive_mean": 4.785333333333333,
+      "range": [
+        1.498,
+        9.289
+      ]
+    },
+    {
+      "game": "asterix",
+      "setting": "sticky0",
+      "editor_runs": 3,
+      "descriptive_mean": 67.19533333333334,
+      "range": [
+        46.076,
+        92.012
+      ]
+    },
+    {
+      "game": "asterix",
+      "setting": "sticky025",
+      "editor_runs": 3,
+      "descriptive_mean": 34.91833333333334,
+      "range": [
+        31.21,
+        40.146
+      ]
+    }
+  ],
+  "scope": "Environment-setting transfer of all nine fixed networks; paired intervals are within-network episode uncertainty, not editor uncertainty; no PPO comparator"
+}

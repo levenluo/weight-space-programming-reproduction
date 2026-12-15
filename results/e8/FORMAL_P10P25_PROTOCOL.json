@@ -1,0 +1,37 @@
+{
+  "status": "FROZEN",
+  "branch": "GADI_LOCAL_PAIRED_V1",
+  "arms": [
+    "p10c",
+    "p25c"
+  ],
+  "task": "math500",
+  "problems_per_arm": 500,
+  "samples_per_problem": 4,
+  "shards": 10,
+  "ordering": "rows[shard::10], independent process/engine seed 0 per shard, matching historical harness",
+  "pilot_responses_reused": false,
+  "runner_sha256": "1e46f1cf0a61013d906c10a027ef27a71fc8908fee5ebe03e806fe921540bac5",
+  "pilot_verification_sha256": "88d1d4ee2911800ec2a48f76f4d898668e85c293c6bd74c0f73f7017ecfc00a5",
+  "A1_cap_gpu_hours": 100,
+  "A1_used_gpu_hours": 67.36028888888889,
+  "reserved_gpu_hours": 8,
+  "remaining_unreserved_gpu_hours": 4.63971111111111,
+  "walltime_per_arm_hours": 4,
+  "ngpus_per_job": 1,
+  "cost_estimate": "High-cutoff arms comparable to completed base 2h38m; 4h cap each, retain partial shards if cap reached.",
+  "success_criteria": "Report MATH-500 paired question effect and 95% bootstrap interval (20000, seed20261104) for both arms against existing Gadi base. These are prespecified auxiliary public-patch comparisons, not independent edits. No other tasks for p10c/p25c.",
+  "remaining_scope": [
+    "GSM8K",
+    "IFEval",
+    "p10c/p25c MATH-500",
+    "five independent edits",
+    "S0",
+    "Gemma negative-result checks"
+  ],
+  "no_threshold_selection_from_pilot": true,
+  "baseline": "Previously completed Gadi base, identical fixed dataset, per-shard prompts, sampling, engine and seeds; no baseline redraw",
+  "baseline_audit_sha256": "b8a87220974f646b67bdae4e0183d6960c3e0409b4fb715b4fa200283057951b",
+  "baseline_protocol_sha256": "aa4185143a4ca34d9f20985203e429e393848391e85c52349f6077f027de1554",
+  "other_reserved_gpu_hours": 20
+}

@@ -1,0 +1,41 @@
+{
+  "status": "FAIL",
+  "tasks": {
+    "math500": {
+      "mean": 0.081,
+      "lo": 0.0625,
+      "hi": 0.1005,
+      "questions": 500,
+      "unit": "question",
+      "replicates": 20000,
+      "seed": 20261104,
+      "method": "percentile cluster bootstrap",
+      "author_value": 0.079,
+      "author_in_95ci": true
+    },
+    "ifeval": {
+      "mean": 0.1987060998151571,
+      "lo": 0.17190388170055454,
+      "hi": 0.22643253234750463,
+      "questions": 541,
+      "unit": "question",
+      "replicates": 20000,
+      "seed": 20261104,
+      "method": "percentile cluster bootstrap",
+      "author_value": 0.21,
+      "author_in_95ci": true
+    },
+    "gsm8k": {
+      "mean": 0.12130401819560273,
+      "lo": 0.10727824109173617,
+      "hi": 0.13570887035633056,
+      "questions": 1319,
+      "unit": "question",
+      "replicates": 20000,
+      "seed": 20261104,
+      "method": "percentile cluster bootstrap",
+      "author_value": 0.138,
+      "author_in_95ci": false
+    }
+  }
+}

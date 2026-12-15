@@ -1,0 +1,45 @@
+{
+  "status": "ALL512_RAW_OUTPUTS_ACCOUNTED_AND_ORIGINAL_RESULTS_PRESERVED",
+  "profile": "mapped-2d-implicit-h-exchange-endpoints/1.0.1",
+  "n": 512,
+  "original": {
+    "pass_count": 7,
+    "fail_count": 2,
+    "unknown_count": 503
+  },
+  "extended": {
+    "pass_count": 26,
+    "fail_count": 486,
+    "unknown_count": 0,
+    "counts": {
+      "MODEL_REFUSAL": 485,
+      "MAPPED_2D_ENDPOINT_PASS": 26,
+      "OUTPUT_FAILED": 1
+    }
+  },
+  "groups": {
+    "unmapped_reactants": {
+      "n": 476,
+      "MODEL_REFUSAL": 476
+    },
+    "implicit_h_exchange": {
+      "n": 27,
+      "MAPPED_2D_ENDPOINT_PASS": 19,
+      "OUTPUT_FAILED": 1,
+      "MODEL_REFUSAL": 7
+    },
+    "original_supported": {
+      "n": 9,
+      "MODEL_REFUSAL": 2,
+      "MAPPED_2D_ENDPOINT_PASS": 7
+    }
+  },
+  "transitions": {
+    "(None, False)": 484,
+    "(None, True)": 19,
+    "(False, False)": 2,
+    "(True, True)": 7
+  },
+  "results_sha256": "110350ee9d3bc1e83141a969e76c3479999d1d1d172839319eb4b3ebcc5fdcee",
+  "source_sha256": "9132ccc8a28dcf4ad2f197819f9812791a70e03de3fe9202860990ddc397a3da"
+}

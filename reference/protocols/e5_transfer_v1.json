@@ -1,0 +1,115 @@
+{
+  "status": "FROZEN_BEFORE_TRANSFER_EVALUATION",
+  "version": "e5_transfer_v1",
+  "frozen_at": "2026-11-04T23:24:00+08:00",
+  "scope": "Approved A3 E5 environment-setting transfer, descriptive only",
+  "selection": "All nine independently generated networks; baseline scores already known; no selection by score or further editor feedback",
+  "settings": [
+    {
+      "id": "sticky0",
+      "sticky_action_prob": 0.0
+    },
+    {
+      "id": "sticky025",
+      "sticky_action_prob": 0.25
+    }
+  ],
+  "baseline_sticky_action_prob": 0.1,
+  "games": [
+    "breakout",
+    "seaquest",
+    "asterix"
+  ],
+  "episodes_per_network_setting": 1000,
+  "seed": 202611030,
+  "action_seed_offset": 1000000,
+  "max_steps": 10000,
+  "minatar": "1.0.15",
+  "networks": [
+    {
+      "id": "e5_asterix_r1",
+      "game": "asterix",
+      "repetition": 1,
+      "answer_sha256": "c2b97a63af3e19ae03d284651019d282ba17c75913a4affa3828facf38744971",
+      "baseline_result_path": "runs/e5_independent_asterix1_v1_evidence/asterix_r1",
+      "baseline_episodes_sha256": "be334038b1505e9abc66aa91ef9aac8ece525e9812d11930f3fe691ec3e3fbd3",
+      "baseline_network_sha256": "64d5110f140a4d914a4833fdd2941d8795c0cd028851bf7e2719107849e5215b"
+    },
+    {
+      "id": "e5_asterix_r2",
+      "game": "asterix",
+      "repetition": 2,
+      "answer_sha256": "0d5b442410f5344234dc3e67bea53ac4aa7c1b7dda92da3e98ce1f2285558916",
+      "baseline_result_path": "runs/a_2321_evidence/runs/e5_independent_remaining4_v2/e5_asterix_r2",
+      "baseline_episodes_sha256": "74e1b6cafe150da7a3177d383c25efc94e91eff4151d71e16d234badc3af824f",
+      "baseline_network_sha256": "30f3d0b04d2b198b9ca936fd3e360a207f00e3b31ea4a1f5d88f8ea2f8787729"
+    },
+    {
+      "id": "e5_asterix_r3",
+      "game": "asterix",
+      "repetition": 3,
+      "answer_sha256": "ff45dc7f194030f71f75cc4938cb5e310ce9cd65a2175c63e5650271a55ff44c",
+      "baseline_result_path": "runs/a_2321_evidence/runs/e5_independent_remaining4_v2/e5_asterix_r3",
+      "baseline_episodes_sha256": "e90e142fcdc7cbb8812afe76eb0fb11fec579443856a30c44aecd09aa551d4c4",
+      "baseline_network_sha256": "c626f0a0139668afd888b740959445a2d8f8018f67c1fedc0569e1cbebd17bd8"
+    },
+    {
+      "id": "e5_breakout_r1",
+      "game": "breakout",
+      "repetition": 1,
+      "answer_sha256": "7bbfd4668235cb22919aff85c52d22ca5f8f1073ccd28cbddf1900d185b1dd92",
+      "baseline_result_path": "runs/heartbeat_0602_e5_first2/breakout_r1",
+      "baseline_episodes_sha256": "4af430a89f493dc682d72e5db4ea1e25dd731a94f62bac59e262c71565c0c722",
+      "baseline_network_sha256": "1680130e6ee6362761749150875cd0ec78a301fe720763a43ef79542997d9a97"
+    },
+    {
+      "id": "e5_breakout_r2",
+      "game": "breakout",
+      "repetition": 2,
+      "answer_sha256": "57da8c48b1e4e5914a5266deab18366d0353940c5810bfdc40c4591c23a5021c",
+      "baseline_result_path": "runs/e5_independent_breakout2_v1_evidence/breakout_r2",
+      "baseline_episodes_sha256": "4614862ca0b3a36a3fd346a87b5b6870126c90ee63cbf2d5a84054abf7c1fe3d",
+      "baseline_network_sha256": "a0a2735866777201f61e79d111d8f1634b21c91ae0070bab2200a911bf512709"
+    },
+    {
+      "id": "e5_breakout_r3",
+      "game": "breakout",
+      "repetition": 3,
+      "answer_sha256": "7ac377e2461b843fd8437939382c31e7c7ca4a687953c2cc9abedb5c5100987a",
+      "baseline_result_path": "runs/a_2321_evidence/runs/e5_independent_remaining4_v2/e5_breakout_r3",
+      "baseline_episodes_sha256": "737c600300166b0825b41304220552930684041691317f700a5bfe9c8f7b5bb5",
+      "baseline_network_sha256": "2f48e5b668814b0efdc022d4895e7e60c0d1201af2b21e649c594e1b101c486d"
+    },
+    {
+      "id": "e5_seaquest_r1",
+      "game": "seaquest",
+      "repetition": 1,
+      "answer_sha256": "85a4775c41a21373e15c354bb885fa04e5dfa21dae5b8c235106477045f16338",
+      "baseline_result_path": "runs/heartbeat_0602_e5_first2/seaquest_r1",
+      "baseline_episodes_sha256": "65c6a65ceb8549a0f9d12bd2f1ee109e4a55c436b457ee0fb9905209bd673e5b",
+      "baseline_network_sha256": "ac93768fc3630078d14aad8c35afdc6092d9cefa123098dc16a6c48f8abd10e5"
+    },
+    {
+      "id": "e5_seaquest_r2",
+      "game": "seaquest",
+      "repetition": 2,
+      "answer_sha256": "606b18dbbef582f1ae171c1a2f6823929b78bd6a36dd98bca87d58d815c829a7",
+      "baseline_result_path": "runs/e5_independent_seaquest2_v1_evidence/seaquest_r2",
+      "baseline_episodes_sha256": "3bd53f3387c33f0574e65c3cb947e1c3a673d2904a520a9c4f4e8a2c11c04f6f",
+      "baseline_network_sha256": "0426c91e5b2befedff6b76f2790cab53d4c76f08e2d2f2621b55db6e039f92a3"
+    },
+    {
+      "id": "e5_seaquest_r3",
+      "game": "seaquest",
+      "repetition": 3,
+      "answer_sha256": "d5753858378dc087995acfeffa081594d2c20f529b5ba14e138813dea7cb84a3",
+      "baseline_result_path": "runs/a_2321_evidence/runs/e5_independent_remaining4_v2/e5_seaquest_r3",
+      "baseline_episodes_sha256": "a9268ae29c4677b6dd34329dd9be808076cc6a8a997406afb7992e73bb8ceae4",
+      "baseline_network_sha256": "3e806599b13a84986fa4a462c38ca76a5eb4927a2fe5c8788441884df84ba5ee"
+    }
+  ],
+  "evaluator_sha256": "aca02537f4b2ec9afe1fb79c5747ade48d58a4b72b3cf3e601ec140b6de0b7d1",
+  "parent_evaluator_sha256": "92f22e41e21896f2b0074dc09aaf1080f763171fd605737265961f339df06357",
+  "statistics": "Each fixed network: mean, SE, capped fraction, paired episode-score differences vs sticky=0.1 with same seed indices; approximate 95% CI mean +/-1.96 SE. Across 3 editors show every value and descriptive mean/range, no pooled-episode CI for editor variance.",
+  "acceptance": "No new success threshold; retain all negative transfer. No local PPO comparator available."
+}

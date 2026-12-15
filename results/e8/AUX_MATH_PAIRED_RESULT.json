@@ -1,0 +1,60 @@
+{
+  "status": "AUXILIARY_MATH500_LOCAL_PAIRED_COMPLETE",
+  "audit_sha256": "5752245e8b94ef5b502a6d4b8baa519100dea74a2baf5c0df77653c0d959101e",
+  "seed": 20261104,
+  "replicates": 20000,
+  "bootstrap_unit": "paired question retaining four generations",
+  "scope": "Prespecified public-patch comparisons; no independent discovery or best-arm selection",
+  "interval_scope": "Marginal 95 percent intervals; no simultaneous-coverage claim",
+  "arms": {
+    "base": {
+      "correct": 164,
+      "n": 2000,
+      "accuracy": 0.082,
+      "length_capped": 1855,
+      "tokens": 61666973,
+      "ci95": [
+        0.0645,
+        0.101
+      ]
+    },
+    "p10c": {
+      "correct": 266,
+      "n": 2000,
+      "accuracy": 0.133,
+      "length_capped": 1728,
+      "tokens": 59694820,
+      "ci95": [
+        0.1105,
+        0.1565
+      ]
+    },
+    "p25c": {
+      "correct": 294,
+      "n": 2000,
+      "accuracy": 0.147,
+      "length_capped": 1723,
+      "tokens": 59441141,
+      "ci95": [
+        0.1235,
+        0.172
+      ]
+    }
+  },
+  "comparisons": {
+    "p10c_minus_base": {
+      "effect": 0.051,
+      "effect_ci95": [
+        0.0345,
+        0.068
+      ]
+    },
+    "p25c_minus_base": {
+      "effect": 0.065,
+      "effect_ci95": [
+        0.0495,
+        0.081
+      ]
+    }
+  }
+}

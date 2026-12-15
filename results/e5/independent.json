@@ -1,0 +1,142 @@
+{
+  "status": "NINE_INDEPENDENT_REPETITIONS_VERIFIED",
+  "verified_repetitions": 9,
+  "required_repetitions": 9,
+  "rows": [
+    {
+      "game": "asterix",
+      "repetition": 1,
+      "n": 1000,
+      "mean": 56.188,
+      "se": 0.811026769237872,
+      "approx95": [
+        54.59838753229377,
+        57.777612467706234
+      ],
+      "capped": 0,
+      "episodes_sha256": "be334038b1505e9abc66aa91ef9aac8ece525e9812d11930f3fe691ec3e3fbd3",
+      "network_sha256": "64d5110f140a4d914a4833fdd2941d8795c0cd028851bf7e2719107849e5215b"
+    },
+    {
+      "id": "e5_asterix_r2",
+      "game": "asterix",
+      "repetition": 2,
+      "mean": 42.992,
+      "se": 0.5549070713712864,
+      "approx95": [
+        41.904382140112276,
+        44.07961785988772
+      ],
+      "n": 1000,
+      "capped": 0,
+      "episodes_sha256": "74e1b6cafe150da7a3177d383c25efc94e91eff4151d71e16d234badc3af824f",
+      "network_sha256": "30f3d0b04d2b198b9ca936fd3e360a207f00e3b31ea4a1f5d88f8ea2f8787729",
+      "answer_sha256": "0d5b442410f5344234dc3e67bea53ac4aa7c1b7dda92da3e98ce1f2285558916"
+    },
+    {
+      "id": "e5_asterix_r3",
+      "game": "asterix",
+      "repetition": 3,
+      "mean": 65.529,
+      "se": 1.0802416771635324,
+      "approx95": [
+        63.41172631275947,
+        67.64627368724052
+      ],
+      "n": 1000,
+      "capped": 0,
+      "episodes_sha256": "e90e142fcdc7cbb8812afe76eb0fb11fec579443856a30c44aecd09aa551d4c4",
+      "network_sha256": "c626f0a0139668afd888b740959445a2d8f8018f67c1fedc0569e1cbebd17bd8",
+      "answer_sha256": "ff45dc7f194030f71f75cc4938cb5e310ce9cd65a2175c63e5650271a55ff44c"
+    },
+    {
+      "game": "breakout",
+      "repetition": 1,
+      "n": 1000,
+      "mean": 538.505,
+      "se": 7.403326361590189,
+      "approx95": [
+        523.9944803312832,
+        553.0155196687168
+      ],
+      "capped": 581,
+      "episodes_sha256": "4af430a89f493dc682d72e5db4ea1e25dd731a94f62bac59e262c71565c0c722",
+      "network_sha256": "1680130e6ee6362761749150875cd0ec78a301fe720763a43ef79542997d9a97"
+    },
+    {
+      "game": "breakout",
+      "repetition": 2,
+      "n": 1000,
+      "mean": 489.546,
+      "se": 5.674242408543268,
+      "approx95": [
+        478.4244848792552,
+        500.6675151207448
+      ],
+      "capped": 720,
+      "episodes_sha256": "4614862ca0b3a36a3fd346a87b5b6870126c90ee63cbf2d5a84054abf7c1fe3d",
+      "network_sha256": "a0a2735866777201f61e79d111d8f1634b21c91ae0070bab2200a911bf512709"
+    },
+    {
+      "id": "e5_breakout_r3",
+      "game": "breakout",
+      "repetition": 3,
+      "mean": 451.672,
+      "se": 9.376584172647668,
+      "approx95": [
+        433.2938950216106,
+        470.05010497838947
+      ],
+      "n": 1000,
+      "capped": 287,
+      "episodes_sha256": "737c600300166b0825b41304220552930684041691317f700a5bfe9c8f7b5bb5",
+      "network_sha256": "2f48e5b668814b0efdc022d4895e7e60c0d1201af2b21e649c594e1b101c486d",
+      "answer_sha256": "7ac377e2461b843fd8437939382c31e7c7ca4a687953c2cc9abedb5c5100987a"
+    },
+    {
+      "game": "seaquest",
+      "repetition": 1,
+      "n": 1000,
+      "mean": 2.067,
+      "se": 0.056193137202586126,
+      "approx95": [
+        1.9568614510829314,
+        2.177138548917069
+      ],
+      "capped": 0,
+      "episodes_sha256": "65c6a65ceb8549a0f9d12bd2f1ee109e4a55c436b457ee0fb9905209bd673e5b",
+      "network_sha256": "ac93768fc3630078d14aad8c35afdc6092d9cefa123098dc16a6c48f8abd10e5"
+    },
+    {
+      "game": "seaquest",
+      "repetition": 2,
+      "n": 1000,
+      "mean": 11.644,
+      "se": 0.3576886987384494,
+      "approx95": [
+        10.94293015047264,
+        12.345069849527361
+      ],
+      "capped": 0,
+      "episodes_sha256": "3bd53f3387c33f0574e65c3cb947e1c3a673d2904a520a9c4f4e8a2c11c04f6f",
+      "network_sha256": "0426c91e5b2befedff6b76f2790cab53d4c76f08e2d2f2621b55db6e039f92a3"
+    },
+    {
+      "id": "e5_seaquest_r3",
+      "game": "seaquest",
+      "repetition": 3,
+      "mean": 21.797,
+      "se": 0.7281263344770322,
+      "approx95": [
+        20.36987238442502,
+        23.224127615574982
+      ],
+      "n": 1000,
+      "capped": 0,
+      "episodes_sha256": "a9268ae29c4677b6dd34329dd9be808076cc6a8a997406afb7992e73bb8ceae4",
+      "network_sha256": "3e806599b13a84986fa4a462c38ca76a5eb4927a2fe5c8788441884df84ba5ee",
+      "answer_sha256": "d5753858378dc087995acfeffa081594d2c20f529b5ba14e138813dea7cb84a3"
+    }
+  ],
+  "interpretation": "Each CI is episode uncertainty for a fixed network, not across-editor uncertainty. No transfer evaluation or local PPO comparison yet."
+}

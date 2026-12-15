@@ -1,0 +1,1057 @@
+﻿model,dataset,uuid,primary_class,input_bytes,capacity_bytes,generation_status,ticks,emitted_bytes,raw_compile,verified_endpoints,strict,generation_error,scoring_status
+v3_c128_n8,historical200,01a07b08-2d15-77c8-a0dd-713f6a4b7995,unknown,446,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-137a-7908-bb43-04630af66d56,unknown,280,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-4849-75a5-a073-2d17927aea21,unknown,348,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-571d-7a4c-a141-87ac6769206d,unknown,438,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-bf54-7b33-b5cb-5d84e88a2db2,unknown,250,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-86cb-7971-8659-212364d4c6c7,unknown,362,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-5456-7534-91f3-207810d22ceb,unknown,348,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-4a98-7e97-bc5b-fe8b460ac0ce,unknown,266,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-6449-72c1-8fb8-36e4d3a1685b,unknown,332,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-24cb-7509-88d7-a06ae4daab62,unknown,242,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-df8d-7be7-95eb-9770b15e7863,unknown,550,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-5dc5-712f-aac2-f643cc04d57d,unknown,200,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-65ca-743c-b63c-f20a332b5091,unknown,554,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-66cb-79ee-958d-0e3dce7e3ae4,unknown,242,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-d832-78bd-8794-6aa31d3f42d9,unknown,468,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-28ed-7c34-aa78-dc7a20ef0f60,unknown,526,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-ae57-7f2d-a411-b6292ff434cf,unknown,434,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-a249-77cd-b91d-360b6c04b8e7,unknown,320,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-97ac-7d04-b3a0-abe8b103ed3c,unknown,252,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-0408-796a-869a-eac6b4bba42e,unknown,255,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-8f4f-7499-bcb9-d05b525930b4,unknown,360,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-c757-7705-9356-2cfff8de73b4,unknown,240,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-cee8-75ba-ae77-566ae4202060,unknown,338,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-e817-7687-bfc7-af67d58e29c4,unknown,544,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-98f2-7ee4-b592-59a49dc96055,unknown,402,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-e4fc-7361-a0dd-279d770f3009,unknown,472,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-6c26-7e89-b7c5-73c022a18458,unknown,427,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-f1c2-7390-8ca1-c377ee5dd2c5,unknown,306,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-0feb-7f62-9ac0-7ae172b77012,unknown,342,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-8f06-7ad8-bfe4-4f140f1d6f7e,unknown,224,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-cf13-761f-b217-da052764337d,unknown,282,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-5691-7c26-bdaa-17dbec9299c2,unknown,282,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-a6ef-7c5b-bdf8-1e4277148880,unknown,588,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-4336-7878-ba83-711161c1f7cf,unknown,350,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-57ad-7260-814e-94e95f5f97b8,unknown,330,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-be9f-7eb2-9e1f-6175524b6f59,unknown,478,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-07bd-75a3-8668-c20ab2c61083,unknown,234,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-4b27-703d-bd60-b22eeefe670c,unknown,320,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-73ca-78dd-b853-ce39b8c34121,unknown,248,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-5e53-7a29-9c31-faf637775f29,unknown,430,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-9f76-7e54-bfd8-539424eff935,unknown,570,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-0fdd-7e6a-8838-98bdef275b19,unknown,464,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-99d1-76ac-a06c-db0b13a03b34,unknown,262,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-e285-78e7-9718-eff88d780430,unknown,340,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-8631-7659-b88b-cec27dd8269a,unknown,316,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-040a-7de2-a48e-a0c7b71ad578,unknown,324,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-a947-7e2e-bcdd-a3b63c92a5d1,unknown,676,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-ac30-7874-84e8-a1e400f56353,unknown,382,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-0bf1-7394-be73-038bc0d8e172,unknown,194,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-c4a5-7efb-b2e1-df4a8ac04c75,unknown,396,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-e875-75ed-8279-aecefe2b2f15,unknown,276,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-66e9-7b9c-b93e-1c08bbb791b5,unknown,242,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-649d-771d-87cf-94c46f3f68b5,unknown,410,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-2517-72d2-bec6-57b063b272e3,unknown,618,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-959c-748f-b73a-865cfd8ae8d2,unknown,530,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-5daf-7a1d-9ae5-d5a200b8186b,unknown,428,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-6c38-7fcc-8137-6792d1d9b11d,unknown,488,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-b723-70dd-b102-f88a298c23fb,unknown,634,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-64da-7475-91e8-ce700a24ef17,unknown,378,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-1c73-7198-b58f-7b1353f06a2d,unknown,336,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-5dcd-750d-a5ad-d0f4be6997f3,unknown,326,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-dfcd-746a-8b3b-a31a8bc24ea8,unknown,426,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-bd56-739e-aea3-eb9e4457400c,unknown,258,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-0bca-7dcb-b73a-a0561d05289a,unknown,285,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-27bc-7801-8b6e-66da30958aae,unknown,222,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-afcb-7088-9061-f634aa0d756d,unknown,210,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-f6be-7f11-ac0e-5e4ef2897ad7,unknown,406,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-7ef2-7a85-89c1-60b441f83d45,unknown,614,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-66fa-7b99-8771-8ba203aba238,unknown,464,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-f12d-7394-8625-427026d53c3c,unknown,570,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-6707-7713-bb4b-7d16c23946ce,unknown,320,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-5d64-7672-b69d-61530b5eb8d4,unknown,210,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-f15a-7505-a1eb-0a83fd5460d6,unknown,424,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-575c-773a-a7d4-a941450c55fd,unknown,124,128,FAILED,1100,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-42e9-7699-a6a9-559d3988cfdc,unknown,506,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-5db5-7aaa-90c2-c6a65db9a471,unknown,474,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-082f-7597-9a2b-c41ead4664fd,unknown,450,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-669d-728e-913d-1bf1667f8dcb,unknown,308,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-0e31-7451-b472-2cd38a8a943d,unknown,248,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-dfbd-7f00-b681-ed8201ec7202,unknown,252,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-95ae-71e5-88ca-5adee3d21acc,unknown,506,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-9837-759a-9b6e-38a9bc9fc9c0,unknown,344,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-e554-779e-a13d-cb197fd1b389,unknown,534,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-e2f3-711f-b74c-2a1c8cdc200a,unknown,434,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-18da-7579-9046-77c3821a4086,unknown,242,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-34a2-731b-bf66-32292f897c12,unknown,386,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-e9f8-7c4f-bd40-7284ce3c74da,unknown,186,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-b67e-739c-9f13-741e3bbb1468,unknown,262,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-647e-79af-8821-6d1eeb3e2a18,unknown,398,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-6ec9-74e6-a1e3-08ef98368b53,unknown,448,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-f85b-7db2-8c37-6c55524ebead,unknown,212,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-fb10-7923-bfa8-a053bb9e34a3,unknown,357,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-5d14-750a-9fcc-4ac83ff8965a,unknown,446,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-9780-7309-b4f9-b0bdca99290a,unknown,412,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-9d99-7e4f-945d-1a53ae29be4c,unknown,456,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-f79a-7527-afa7-ddea98ff0c19,unknown,478,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-e00a-7b43-b2ec-523036db981c,unknown,424,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-7e1f-7aa2-8257-db930b869dc2,unknown,402,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-9a34-7f52-b338-f8a2f3455c8c,unknown,506,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-668a-7310-bd08-45ce0aee8176,unknown,176,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-13dc-7a89-98d7-7c8d6467055b,unknown,488,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-87e1-7547-b9c5-fb9ba23eb444,unknown,458,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-287d-7aab-8d1e-ef8260dcfd11,unknown,324,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-d7b5-7391-86f1-fa9d66bbd629,unknown,176,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-9da7-7f60-9bd2-fc985cf2e54e,unknown,538,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-dbd4-75b9-ba70-68ea714308a4,unknown,338,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-a1b6-7f35-94df-d64c7c034e65,unknown,310,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-ae55-7a4c-a9e5-e31169e01431,unknown,300,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-f74e-762d-9f91-8f54ac08e98a,unknown,460,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-c34e-71b8-98d1-450ee7a451cd,unknown,492,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-c8a5-7703-aafc-9099c3cabe77,unknown,250,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-6eb7-7ac6-86d0-66c3b2565da4,unknown,390,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-212e-7b19-af86-a5e4f7139de6,unknown,254,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-31d5-71eb-ad7f-41febe38119a,unknown,296,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-91e5-7c67-a4fe-5b1b897c9163,unknown,520,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-4ef6-7a14-a674-a0c4295921b7,unknown,312,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-89a1-70f5-b5c5-81c99067183a,unknown,448,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-20f8-7dd4-a789-40bd672ac78c,unknown,331,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-3cf1-7ab4-82fd-99a06a809068,unknown,454,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-77ed-7f17-bcef-454c002e7fb1,unknown,428,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-73e4-7051-86b3-66e7ed74f12b,unknown,446,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-f753-7033-bb4f-c49355de5281,unknown,236,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-86bc-7a4b-9206-bbd0d9f5baa6,unknown,404,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-65f4-79b6-be8f-39a1b04a29f2,unknown,350,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-ff65-7ddc-be8a-45f83d451306,unknown,396,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-066c-769d-b3d9-d92fdb9a3b6b,unknown,344,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-ce80-76a3-ae0e-7b046ec8a7b7,unknown,138,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-9785-7330-8835-c7a3dcf22044,unknown,364,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-d0c0-7881-8a65-073a5f3e8401,unknown,220,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-984f-77f1-a20c-20c7d664b875,unknown,300,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-52c4-7873-a687-28fdf028f816,unknown,264,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-2d0d-7a4a-9a1d-40afadacf8a8,unknown,614,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-1907-7828-98b7-5558b472cbd9,unknown,408,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-6722-76ca-95cb-c0383bbe250d,unknown,280,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-803f-7541-ab2a-940d2ecdec15,unknown,414,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-6c2f-784e-acac-ac862473883e,unknown,458,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-3cf6-733a-94ee-b034131f6bde,unknown,478,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-3fa3-7aab-bc1e-18e116bd0eb0,unknown,380,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-95c7-77fa-a848-e76444638e44,unknown,426,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-8dc5-7d26-9084-07138a3a40e7,unknown,294,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-5dd4-7cec-8889-4fc581e99abd,unknown,457,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-656d-78a3-877c-fbb7bfd171e1,unknown,344,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-9195-7ca8-861d-9422f0405c66,unknown,356,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-1919-7bc5-ab21-04d8a1fff4a6,unknown,598,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-5455-7cce-94c9-6c3eb28fe23a,unknown,206,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-a98a-7a7d-b02e-909eb0fd8285,unknown,386,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-3ace-75f0-926c-7930eaf9e24e,unknown,280,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-07d8-78e0-8134-28b104cf8dc9,unknown,110,128,GENERATED,13770,1337,True,True,True,,SCORED
+v3_c128_n8,historical200,01a07b07-28e6-77fb-aa8c-402045f0d306,unknown,153,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-b8ef-79f1-9b52-5c3b4eac2db8,unknown,378,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-0bda-7033-ba9b-9f40bde859b8,unknown,468,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-a66d-7845-a353-29458eca91a1,unknown,346,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-780b-7ab0-b2e8-173d6d70e83c,unknown,490,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-dbca-7bb8-bc7a-8106dc372c27,unknown,414,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-1022-7c4b-9dfe-7e6d63b81572,unknown,264,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-660c-7156-af78-256b44c20eb1,unknown,240,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-5231-7d80-8708-2ce1bbf6335a,unknown,480,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-ee60-7846-b9da-8a47e0192466,unknown,334,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-44ef-7a2b-818a-8a2d089777e2,unknown,340,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-3491-7c03-aae3-da37f10cbe18,unknown,346,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-a202-704d-b011-02d5b8fe3ec8,unknown,346,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-322a-738e-9418-9eb57d538a31,unknown,556,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-3c53-738f-85c5-baadef82c45d,unknown,492,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-251c-79cc-8c6c-ba8e91ed7530,unknown,606,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-c089-78a2-b7e3-120521537650,unknown,210,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-f8bd-7ce9-9dba-3bb4c755e766,unknown,428,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-a6cc-7df0-945e-3599bb8a8f18,unknown,718,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-1ff3-7cf7-b43f-82d24c590e98,unknown,334,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-df76-7c13-ba31-aa130b084b76,unknown,526,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-da99-7b0d-a885-dfd470c8f026,unknown,300,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-d4a0-737d-bfc5-037062be8ffd,unknown,215,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-5d3b-742c-ad2f-fc6fd92a9da8,unknown,264,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-430b-7ad2-8a94-dcc78a8b3e02,unknown,394,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-89bc-7ea2-8814-3bde027228b3,unknown,309,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-4e8b-7440-9a2f-100c9f545ab7,unknown,430,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-eec3-7e6a-acf6-e77b39e16dc1,unknown,432,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-9738-7991-bd2f-96be59be46bd,unknown,394,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-960e-7c94-b5f1-94c5264ea8c3,unknown,304,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-256c-768b-aad0-9375dad72424,unknown,330,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-56e7-78fe-94f7-ad39f7475582,unknown,200,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-d1de-7681-8847-d32f281936f5,unknown,412,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-b73d-74dd-9026-b5e7f849fd53,unknown,300,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-862a-7c80-9fcb-3ae930adb8a9,unknown,224,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-1360-7344-86f3-0dab9d925cea,unknown,424,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-0762-76fb-a1b9-e5abdb70719d,unknown,424,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-986e-7821-aa94-761187b7562a,unknown,360,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-db0a-7e63-97e1-86e269b97400,unknown,150,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-d65e-791b-926b-7cd964d7c15c,unknown,326,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-dfa0-7b57-8195-afc196f1d565,unknown,236,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-2144-718d-81af-9fcfb9cdcd58,unknown,318,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-7b4c-7d1d-a10e-622e06b57c7d,unknown,346,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-c536-76ea-b809-9c4ab3feb650,unknown,340,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-31b1-7005-abe5-2f0fb20f976a,unknown,444,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b09-1006-7612-a791-038d0edbbcaa,unknown,364,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b06-ff04-7faf-af1b-5a1e31c5fe94,unknown,368,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b07-3a91-7131-ba8b-02ff64005f0d,unknown,344,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-c8bf-7f11-a677-c1202fc2e138,unknown,126,128,FAILED,1071,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b05-f098-7187-aece-03a222eda0a7,unknown,480,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-87d4-7f7c-b055-d34abc2ceb65,unknown,345,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,historical200,01a07b08-b8f0-7a72-b4b8-73ce1658b3d7,unknown,522,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-adc7-7d66-b09f-75120bf4c4c8,acid_base,264,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-1178-7170-85fe-377121f32c94,acid_base,194,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-ea7a-7e7d-9ba7-b430dcbc52b0,addition,194,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-057a-7be5-a992-11fad42e6cd9,addition,348,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-c260-7998-a811-fb7b6a11d3a6,condensation,336,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-2d67-73d8-a1e0-c439388e5d4b,condensation,168,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-77f0-7b69-8644-f2ed1e812553,cycloaddition,291,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-f7d6-7607-ab8e-b4e532025a20,cycloaddition,215,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-149c-7f6a-97c3-b7fccbaebed5,elimination,179,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-d3ee-7519-bb72-d7542f812b20,elimination,241,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-6121-740f-9a13-0db890a2469b,hydrolysis_hydration,149,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-4efc-78f5-b146-3fd8136daf34,hydrolysis_hydration,115,128,FAILED,1110,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-0cb0-7823-bdef-cc9e49cf2267,olefination,463,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-b0d4-77e5-9458-39a2016354ff,olefination,549,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-b353-7961-a1f1-94264e06e523,oxidation_reduction,471,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-4f42-7834-b3ac-ec06ae241f92,oxidation_reduction,115,128,FAILED,1095,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-b4ba-784f-a374-553469532e63,rearrangement,357,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-471c-7867-8cba-2077d1cd92d2,rearrangement,391,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-27a5-77d4-8329-e6d66161f2a8,substitution,568,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-a483-71f1-a0e3-000913d52056,substitution,298,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-6cec-72eb-a06e-43bf2e628f20,substitution,364,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-3d48-7beb-aaa1-adfe4547ffee,substitution,484,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-ba73-7bf3-a6f2-0d5cb1aed1df,substitution,342,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-94f1-777c-bfee-a3e1314a1ad5,substitution,160,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-dcd3-778e-ab97-3d2e1ef6b6c0,substitution,410,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-2d83-7fc0-8848-fbdd26512a2d,substitution,294,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-7e15-7870-8394-4f2db0b1f794,substitution,636,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-ba33-7ff1-8718-a1b4454b7d7c,substitution,456,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-f133-7fe9-aeaa-5445c324e4b5,substitution,330,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-db69-70ee-bde3-c609503678a3,condensation,410,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-a0da-7fe3-8bec-271e441ca756,condensation,428,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-4f06-7abd-b0d3-d96e6e73a043,condensation,178,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-2249-7f15-bd15-745cb0c18c60,substitution,244,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-ab41-78f2-a12f-4663500d1ed8,substitution,328,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-ad84-7513-a54f-e9597c5dd9f3,substitution,178,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-72ce-77af-8447-85b678ad6603,substitution,409,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-051a-7ed6-9d72-fb0fa3cc6458,substitution,290,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-754c-7ea8-84f2-db7a24d002dd,condensation,262,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-dd43-712c-9f8b-96b6500385c9,condensation,378,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-1e74-78fd-9ebc-431627597483,substitution,426,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-f3f3-7530-804e-3c6d4a1e1135,substitution,234,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-d614-7fa2-ad19-b17095e07bbf,substitution,384,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-ecee-718e-a803-0e95f199e731,substitution,388,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-602e-787d-bbc7-049b6f3a7380,substitution,330,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-3555-76f7-b082-ae20ea27bac4,substitution,310,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-67d0-7148-b50e-b1bc8654a984,substitution,280,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-cf83-7eb6-97e1-b21f8b5f422a,substitution,240,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-2786-7c8b-8335-ac89997248e6,substitution,155,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-791a-7f10-980f-333825ed667a,condensation,318,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-1e33-75c9-9bb3-2a74c763e28d,condensation,404,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-b10d-7db9-92e5-c442e15a878a,addition,148,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-21d8-7865-ac6e-fd567e143b74,substitution,580,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-f85e-7d79-9104-3bf5b64280aa,substitution,362,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-0879-75e4-a4b3-9238955542aa,addition,582,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03984-b45a-7162-a2ec-8692b693aaec,substitution,308,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-8b88-7c8e-9d5c-d931f75967ca,substitution,384,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-94bd-759e-b8fb-37242bcbb70f,substitution,394,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-ec26-7412-8fcb-524a97c4f75b,substitution,134,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-abab-7681-ab84-e790490f7049,substitution,404,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-dc89-7dbd-ac0e-8c10cb90d13d,substitution,370,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-eaeb-7ddb-bdc4-b7cbbfc43889,addition,137,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03986-7493-797e-b75c-c435ef22689c,substitution,662,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03987-cac9-7ddf-95ce-85d5993f21f9,acid_base,280,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c128_n8,validation64,01a03985-3cf5-7cd4-97e7-22c2d94dfe97,substitution,390,128,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-2d15-77c8-a0dd-713f6a4b7995,unknown,446,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-137a-7908-bb43-04630af66d56,unknown,280,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-4849-75a5-a073-2d17927aea21,unknown,348,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-571d-7a4c-a141-87ac6769206d,unknown,438,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-bf54-7b33-b5cb-5d84e88a2db2,unknown,250,256,FAILED,1145,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-86cb-7971-8659-212364d4c6c7,unknown,362,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-5456-7534-91f3-207810d22ceb,unknown,348,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-4a98-7e97-bc5b-fe8b460ac0ce,unknown,266,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-6449-72c1-8fb8-36e4d3a1685b,unknown,332,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-24cb-7509-88d7-a06ae4daab62,unknown,242,256,FAILED,2659,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-df8d-7be7-95eb-9770b15e7863,unknown,550,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-5dc5-712f-aac2-f643cc04d57d,unknown,200,256,GENERATED,27942,2062,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b08-65ca-743c-b63c-f20a332b5091,unknown,554,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-66cb-79ee-958d-0e3dce7e3ae4,unknown,242,256,GENERATED,27536,2096,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b05-d832-78bd-8794-6aa31d3f42d9,unknown,468,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-28ed-7c34-aa78-dc7a20ef0f60,unknown,526,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-ae57-7f2d-a411-b6292ff434cf,unknown,434,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-a249-77cd-b91d-360b6c04b8e7,unknown,320,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-97ac-7d04-b3a0-abe8b103ed3c,unknown,252,256,FAILED,1698,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-0408-796a-869a-eac6b4bba42e,unknown,255,256,FAILED,1669,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-8f4f-7499-bcb9-d05b525930b4,unknown,360,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-c757-7705-9356-2cfff8de73b4,unknown,240,256,FAILED,1690,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-cee8-75ba-ae77-566ae4202060,unknown,338,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-e817-7687-bfc7-af67d58e29c4,unknown,544,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-98f2-7ee4-b592-59a49dc96055,unknown,402,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-e4fc-7361-a0dd-279d770f3009,unknown,472,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-6c26-7e89-b7c5-73c022a18458,unknown,427,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-f1c2-7390-8ca1-c377ee5dd2c5,unknown,306,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-0feb-7f62-9ac0-7ae172b77012,unknown,342,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-8f06-7ad8-bfe4-4f140f1d6f7e,unknown,224,256,GENERATED,26976,2084,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b06-cf13-761f-b217-da052764337d,unknown,282,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-5691-7c26-bdaa-17dbec9299c2,unknown,282,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-a6ef-7c5b-bdf8-1e4277148880,unknown,588,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-4336-7878-ba83-711161c1f7cf,unknown,350,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-57ad-7260-814e-94e95f5f97b8,unknown,330,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-be9f-7eb2-9e1f-6175524b6f59,unknown,478,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-07bd-75a3-8668-c20ab2c61083,unknown,234,256,GENERATED,29056,2184,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-4b27-703d-bd60-b22eeefe670c,unknown,320,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-73ca-78dd-b853-ce39b8c34121,unknown,248,256,FAILED,1649,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-5e53-7a29-9c31-faf637775f29,unknown,430,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-9f76-7e54-bfd8-539424eff935,unknown,570,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-0fdd-7e6a-8838-98bdef275b19,unknown,464,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-99d1-76ac-a06c-db0b13a03b34,unknown,262,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-e285-78e7-9718-eff88d780430,unknown,340,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-8631-7659-b88b-cec27dd8269a,unknown,316,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-040a-7de2-a48e-a0c7b71ad578,unknown,324,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-a947-7e2e-bcdd-a3b63c92a5d1,unknown,676,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-ac30-7874-84e8-a1e400f56353,unknown,382,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-0bf1-7394-be73-038bc0d8e172,unknown,194,256,GENERATED,32216,2207,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b09-c4a5-7efb-b2e1-df4a8ac04c75,unknown,396,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-e875-75ed-8279-aecefe2b2f15,unknown,276,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-66e9-7b9c-b93e-1c08bbb791b5,unknown,242,256,GENERATED,27922,2247,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-649d-771d-87cf-94c46f3f68b5,unknown,410,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-2517-72d2-bec6-57b063b272e3,unknown,618,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-959c-748f-b73a-865cfd8ae8d2,unknown,530,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-5daf-7a1d-9ae5-d5a200b8186b,unknown,428,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-6c38-7fcc-8137-6792d1d9b11d,unknown,488,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-b723-70dd-b102-f88a298c23fb,unknown,634,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-64da-7475-91e8-ce700a24ef17,unknown,378,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-1c73-7198-b58f-7b1353f06a2d,unknown,336,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-5dcd-750d-a5ad-d0f4be6997f3,unknown,326,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-dfcd-746a-8b3b-a31a8bc24ea8,unknown,426,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-bd56-739e-aea3-eb9e4457400c,unknown,258,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-0bca-7dcb-b73a-a0561d05289a,unknown,285,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-27bc-7801-8b6e-66da30958aae,unknown,222,256,GENERATED,26920,2082,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-afcb-7088-9061-f634aa0d756d,unknown,210,256,GENERATED,29789,2121,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b08-f6be-7f11-ac0e-5e4ef2897ad7,unknown,406,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-7ef2-7a85-89c1-60b441f83d45,unknown,614,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-66fa-7b99-8771-8ba203aba238,unknown,464,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-f12d-7394-8625-427026d53c3c,unknown,570,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-6707-7713-bb4b-7d16c23946ce,unknown,320,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-5d64-7672-b69d-61530b5eb8d4,unknown,210,256,GENERATED,29653,2098,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b05-f15a-7505-a1eb-0a83fd5460d6,unknown,424,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-575c-773a-a7d4-a941450c55fd,unknown,124,256,GENERATED,15133,1395,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-42e9-7699-a6a9-559d3988cfdc,unknown,506,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-5db5-7aaa-90c2-c6a65db9a471,unknown,474,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-082f-7597-9a2b-c41ead4664fd,unknown,450,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-669d-728e-913d-1bf1667f8dcb,unknown,308,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-0e31-7451-b472-2cd38a8a943d,unknown,248,256,FAILED,1657,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-dfbd-7f00-b681-ed8201ec7202,unknown,252,256,FAILED,1596,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-95ae-71e5-88ca-5adee3d21acc,unknown,506,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-9837-759a-9b6e-38a9bc9fc9c0,unknown,344,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-e554-779e-a13d-cb197fd1b389,unknown,534,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-e2f3-711f-b74c-2a1c8cdc200a,unknown,434,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-18da-7579-9046-77c3821a4086,unknown,242,256,GENERATED,29351,2225,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b08-34a2-731b-bf66-32292f897c12,unknown,386,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-e9f8-7c4f-bd40-7284ce3c74da,unknown,186,256,GENERATED,27912,2046,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b06-b67e-739c-9f13-741e3bbb1468,unknown,262,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-647e-79af-8821-6d1eeb3e2a18,unknown,398,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-6ec9-74e6-a1e3-08ef98368b53,unknown,448,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-f85b-7db2-8c37-6c55524ebead,unknown,212,256,GENERATED,34404,2310,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-fb10-7923-bfa8-a053bb9e34a3,unknown,357,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-5d14-750a-9fcc-4ac83ff8965a,unknown,446,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-9780-7309-b4f9-b0bdca99290a,unknown,412,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-9d99-7e4f-945d-1a53ae29be4c,unknown,456,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-f79a-7527-afa7-ddea98ff0c19,unknown,478,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-e00a-7b43-b2ec-523036db981c,unknown,424,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-7e1f-7aa2-8257-db930b869dc2,unknown,402,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-9a34-7f52-b338-f8a2f3455c8c,unknown,506,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-668a-7310-bd08-45ce0aee8176,unknown,176,256,GENERATED,20101,1788,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b08-13dc-7a89-98d7-7c8d6467055b,unknown,488,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-87e1-7547-b9c5-fb9ba23eb444,unknown,458,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-287d-7aab-8d1e-ef8260dcfd11,unknown,324,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-d7b5-7391-86f1-fa9d66bbd629,unknown,176,256,GENERATED,21795,1820,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-9da7-7f60-9bd2-fc985cf2e54e,unknown,538,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-dbd4-75b9-ba70-68ea714308a4,unknown,338,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-a1b6-7f35-94df-d64c7c034e65,unknown,310,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-ae55-7a4c-a9e5-e31169e01431,unknown,300,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-f74e-762d-9f91-8f54ac08e98a,unknown,460,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-c34e-71b8-98d1-450ee7a451cd,unknown,492,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-c8a5-7703-aafc-9099c3cabe77,unknown,250,256,FAILED,1791,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-6eb7-7ac6-86d0-66c3b2565da4,unknown,390,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-212e-7b19-af86-a5e4f7139de6,unknown,254,256,FAILED,1658,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-31d5-71eb-ad7f-41febe38119a,unknown,296,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-91e5-7c67-a4fe-5b1b897c9163,unknown,520,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-4ef6-7a14-a674-a0c4295921b7,unknown,312,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-89a1-70f5-b5c5-81c99067183a,unknown,448,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-20f8-7dd4-a789-40bd672ac78c,unknown,331,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-3cf1-7ab4-82fd-99a06a809068,unknown,454,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-77ed-7f17-bcef-454c002e7fb1,unknown,428,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-73e4-7051-86b3-66e7ed74f12b,unknown,446,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-f753-7033-bb4f-c49355de5281,unknown,236,256,GENERATED,32004,2230,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b06-86bc-7a4b-9206-bbd0d9f5baa6,unknown,404,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-65f4-79b6-be8f-39a1b04a29f2,unknown,350,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-ff65-7ddc-be8a-45f83d451306,unknown,396,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-066c-769d-b3d9-d92fdb9a3b6b,unknown,344,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-ce80-76a3-ae0e-7b046ec8a7b7,unknown,138,256,GENERATED,16533,1494,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b05-9785-7330-8835-c7a3dcf22044,unknown,364,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-d0c0-7881-8a65-073a5f3e8401,unknown,220,256,GENERATED,25254,2038,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b06-984f-77f1-a20c-20c7d664b875,unknown,300,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-52c4-7873-a687-28fdf028f816,unknown,264,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-2d0d-7a4a-9a1d-40afadacf8a8,unknown,614,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-1907-7828-98b7-5558b472cbd9,unknown,408,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-6722-76ca-95cb-c0383bbe250d,unknown,280,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-803f-7541-ab2a-940d2ecdec15,unknown,414,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-6c2f-784e-acac-ac862473883e,unknown,458,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-3cf6-733a-94ee-b034131f6bde,unknown,478,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-3fa3-7aab-bc1e-18e116bd0eb0,unknown,380,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-95c7-77fa-a848-e76444638e44,unknown,426,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-8dc5-7d26-9084-07138a3a40e7,unknown,294,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-5dd4-7cec-8889-4fc581e99abd,unknown,457,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-656d-78a3-877c-fbb7bfd171e1,unknown,344,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-9195-7ca8-861d-9422f0405c66,unknown,356,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-1919-7bc5-ab21-04d8a1fff4a6,unknown,598,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-5455-7cce-94c9-6c3eb28fe23a,unknown,206,256,GENERATED,23265,1932,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b08-a98a-7a7d-b02e-909eb0fd8285,unknown,386,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-3ace-75f0-926c-7930eaf9e24e,unknown,280,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-07d8-78e0-8134-28b104cf8dc9,unknown,110,256,GENERATED,13770,1337,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-28e6-77fb-aa8c-402045f0d306,unknown,153,256,GENERATED,18283,1557,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b08-b8ef-79f1-9b52-5c3b4eac2db8,unknown,378,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-0bda-7033-ba9b-9f40bde859b8,unknown,468,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-a66d-7845-a353-29458eca91a1,unknown,346,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-780b-7ab0-b2e8-173d6d70e83c,unknown,490,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-dbca-7bb8-bc7a-8106dc372c27,unknown,414,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-1022-7c4b-9dfe-7e6d63b81572,unknown,264,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-660c-7156-af78-256b44c20eb1,unknown,240,256,GENERATED,27774,2100,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-5231-7d80-8708-2ce1bbf6335a,unknown,480,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-ee60-7846-b9da-8a47e0192466,unknown,334,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-44ef-7a2b-818a-8a2d089777e2,unknown,340,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-3491-7c03-aae3-da37f10cbe18,unknown,346,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-a202-704d-b011-02d5b8fe3ec8,unknown,346,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-322a-738e-9418-9eb57d538a31,unknown,556,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-3c53-738f-85c5-baadef82c45d,unknown,492,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-251c-79cc-8c6c-ba8e91ed7530,unknown,606,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-c089-78a2-b7e3-120521537650,unknown,210,256,GENERATED,25076,1982,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b05-f8bd-7ce9-9dba-3bb4c755e766,unknown,428,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-a6cc-7df0-945e-3599bb8a8f18,unknown,718,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-1ff3-7cf7-b43f-82d24c590e98,unknown,334,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-df76-7c13-ba31-aa130b084b76,unknown,526,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-da99-7b0d-a885-dfd470c8f026,unknown,300,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-d4a0-737d-bfc5-037062be8ffd,unknown,215,256,GENERATED,25577,2009,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b09-5d3b-742c-ad2f-fc6fd92a9da8,unknown,264,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-430b-7ad2-8a94-dcc78a8b3e02,unknown,394,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-89bc-7ea2-8814-3bde027228b3,unknown,309,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-4e8b-7440-9a2f-100c9f545ab7,unknown,430,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-eec3-7e6a-acf6-e77b39e16dc1,unknown,432,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-9738-7991-bd2f-96be59be46bd,unknown,394,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-960e-7c94-b5f1-94c5264ea8c3,unknown,304,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-256c-768b-aad0-9375dad72424,unknown,330,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-56e7-78fe-94f7-ad39f7475582,unknown,200,256,GENERATED,27955,2059,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-d1de-7681-8847-d32f281936f5,unknown,412,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-b73d-74dd-9026-b5e7f849fd53,unknown,300,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-862a-7c80-9fcb-3ae930adb8a9,unknown,224,256,GENERATED,31744,2213,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b08-1360-7344-86f3-0dab9d925cea,unknown,424,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-0762-76fb-a1b9-e5abdb70719d,unknown,424,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-986e-7821-aa94-761187b7562a,unknown,360,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-db0a-7e63-97e1-86e269b97400,unknown,150,256,GENERATED,20105,1569,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b06-d65e-791b-926b-7cd964d7c15c,unknown,326,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-dfa0-7b57-8195-afc196f1d565,unknown,236,256,GENERATED,32098,2257,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b07-2144-718d-81af-9fcfb9cdcd58,unknown,318,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-7b4c-7d1d-a10e-622e06b57c7d,unknown,346,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-c536-76ea-b809-9c4ab3feb650,unknown,340,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-31b1-7005-abe5-2f0fb20f976a,unknown,444,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b09-1006-7612-a791-038d0edbbcaa,unknown,364,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b06-ff04-7faf-af1b-5a1e31c5fe94,unknown,368,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b07-3a91-7131-ba8b-02ff64005f0d,unknown,344,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b05-c8bf-7f11-a677-c1202fc2e138,unknown,126,256,GENERATED,16838,1497,True,True,True,,SCORED
+v3_c256_n16,historical200,01a07b05-f098-7187-aece-03a222eda0a7,unknown,480,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-87d4-7f7c-b055-d34abc2ceb65,unknown,345,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,historical200,01a07b08-b8f0-7a72-b4b8-73ce1658b3d7,unknown,522,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03984-adc7-7d66-b09f-75120bf4c4c8,acid_base,264,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-1178-7170-85fe-377121f32c94,acid_base,194,256,GENERATED,27767,2037,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03985-ea7a-7e7d-9ba7-b430dcbc52b0,addition,194,256,GENERATED,23669,1829,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03985-057a-7be5-a992-11fad42e6cd9,addition,348,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-c260-7998-a811-fb7b6a11d3a6,condensation,336,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-2d67-73d8-a1e0-c439388e5d4b,condensation,168,256,GENERATED,21822,1742,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03987-77f0-7b69-8644-f2ed1e812553,cycloaddition,291,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03984-f7d6-7607-ab8e-b4e532025a20,cycloaddition,215,256,GENERATED,25852,2088,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03987-149c-7f6a-97c3-b7fccbaebed5,elimination,179,256,GENERATED,20906,1724,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03985-d3ee-7519-bb72-d7542f812b20,elimination,241,256,FAILED,1121,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-6121-740f-9a13-0db890a2469b,hydrolysis_hydration,149,256,GENERATED,18225,1598,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03987-4efc-78f5-b146-3fd8136daf34,hydrolysis_hydration,115,256,GENERATED,15398,1436,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03987-0cb0-7823-bdef-cc9e49cf2267,olefination,463,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-b0d4-77e5-9458-39a2016354ff,olefination,549,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-b353-7961-a1f1-94264e06e523,oxidation_reduction,471,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-4f42-7834-b3ac-ec06ae241f92,oxidation_reduction,115,256,GENERATED,17149,1354,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03984-b4ba-784f-a374-553469532e63,rearrangement,357,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-471c-7867-8cba-2077d1cd92d2,rearrangement,391,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-27a5-77d4-8329-e6d66161f2a8,substitution,568,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-a483-71f1-a0e3-000913d52056,substitution,298,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-6cec-72eb-a06e-43bf2e628f20,substitution,364,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-3d48-7beb-aaa1-adfe4547ffee,substitution,484,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-ba73-7bf3-a6f2-0d5cb1aed1df,substitution,342,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-94f1-777c-bfee-a3e1314a1ad5,substitution,160,256,GENERATED,20122,1717,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03985-dcd3-778e-ab97-3d2e1ef6b6c0,substitution,410,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-2d83-7fc0-8848-fbdd26512a2d,substitution,294,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-7e15-7870-8394-4f2db0b1f794,substitution,636,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-ba33-7ff1-8718-a1b4454b7d7c,substitution,456,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03984-f133-7fe9-aeaa-5445c324e4b5,substitution,330,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-db69-70ee-bde3-c609503678a3,condensation,410,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-a0da-7fe3-8bec-271e441ca756,condensation,428,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-4f06-7abd-b0d3-d96e6e73a043,condensation,178,256,GENERATED,23648,1842,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03985-2249-7f15-bd15-745cb0c18c60,substitution,244,256,FAILED,1679,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-ab41-78f2-a12f-4663500d1ed8,substitution,328,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03984-ad84-7513-a54f-e9597c5dd9f3,substitution,178,256,GENERATED,21632,1773,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03984-72ce-77af-8447-85b678ad6603,substitution,409,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-051a-7ed6-9d72-fb0fa3cc6458,substitution,290,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-754c-7ea8-84f2-db7a24d002dd,condensation,262,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-dd43-712c-9f8b-96b6500385c9,condensation,378,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-1e74-78fd-9ebc-431627597483,substitution,426,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-f3f3-7530-804e-3c6d4a1e1135,substitution,234,256,GENERATED,29052,2183,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03984-d614-7fa2-ad19-b17095e07bbf,substitution,384,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-ecee-718e-a803-0e95f199e731,substitution,388,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03984-602e-787d-bbc7-049b6f3a7380,substitution,330,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-3555-76f7-b082-ae20ea27bac4,substitution,310,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-67d0-7148-b50e-b1bc8654a984,substitution,280,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03984-cf83-7eb6-97e1-b21f8b5f422a,substitution,240,256,FAILED,2184,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-2786-7c8b-8335-ac89997248e6,substitution,155,256,GENERATED,18261,1548,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03984-791a-7f10-980f-333825ed667a,condensation,318,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-1e33-75c9-9bb3-2a74c763e28d,condensation,404,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-b10d-7db9-92e5-c442e15a878a,addition,148,256,GENERATED,18413,1572,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03985-21d8-7865-ac6e-fd567e143b74,substitution,580,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-f85e-7d79-9104-3bf5b64280aa,substitution,362,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-0879-75e4-a4b3-9238955542aa,addition,582,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03984-b45a-7162-a2ec-8692b693aaec,substitution,308,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-8b88-7c8e-9d5c-d931f75967ca,substitution,384,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-94bd-759e-b8fb-37242bcbb70f,substitution,394,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03986-ec26-7412-8fcb-524a97c4f75b,substitution,134,256,GENERATED,18621,1532,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03986-abab-7681-ab84-e790490f7049,substitution,404,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-dc89-7dbd-ac0e-8c10cb90d13d,substitution,370,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-eaeb-7ddb-bdc4-b7cbbfc43889,addition,137,256,GENERATED,16507,1521,True,True,True,,SCORED
+v3_c256_n16,validation64,01a03986-7493-797e-b75c-c435ef22689c,substitution,662,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03987-cac9-7ddf-95ce-85d5993f21f9,acid_base,280,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c256_n16,validation64,01a03985-3cf5-7cd4-97e7-22c2d94dfe97,substitution,390,256,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-2d15-77c8-a0dd-713f6a4b7995,unknown,446,512,FAILED,22592,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-137a-7908-bb43-04630af66d56,unknown,280,512,GENERATED,36304,2500,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-4849-75a5-a073-2d17927aea21,unknown,348,512,GENERATED,46561,2884,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-571d-7a4c-a141-87ac6769206d,unknown,438,512,GENERATED,63515,3486,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-bf54-7b33-b5cb-5d84e88a2db2,unknown,250,512,GENERATED,36528,2396,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-86cb-7971-8659-212364d4c6c7,unknown,362,512,GENERATED,48967,3003,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-5456-7534-91f3-207810d22ceb,unknown,348,512,GENERATED,46641,2897,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-4a98-7e97-bc5b-fe8b460ac0ce,unknown,266,512,GENERATED,31495,2237,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-6449-72c1-8fb8-36e4d3a1685b,unknown,332,512,GENERATED,43951,2778,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-24cb-7509-88d7-a06ae4daab62,unknown,242,512,GENERATED,39079,2560,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-df8d-7be7-95eb-9770b15e7863,unknown,550,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-5dc5-712f-aac2-f643cc04d57d,unknown,200,512,GENERATED,27942,2062,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-65ca-743c-b63c-f20a332b5091,unknown,554,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-66cb-79ee-958d-0e3dce7e3ae4,unknown,242,512,GENERATED,27536,2096,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-d832-78bd-8794-6aa31d3f42d9,unknown,468,512,FAILED,25680,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-28ed-7c34-aa78-dc7a20ef0f60,unknown,526,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-ae57-7f2d-a411-b6292ff434cf,unknown,434,512,FAILED,21799,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-a249-77cd-b91d-360b6c04b8e7,unknown,320,512,GENERATED,46532,2823,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-97ac-7d04-b3a0-abe8b103ed3c,unknown,252,512,GENERATED,31551,2252,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-0408-796a-869a-eac6b4bba42e,unknown,255,512,GENERATED,31758,2325,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-8f4f-7499-bcb9-d05b525930b4,unknown,360,512,GENERATED,55533,3009,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-c757-7705-9356-2cfff8de73b4,unknown,240,512,GENERATED,34508,2363,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-cee8-75ba-ae77-566ae4202060,unknown,338,512,GENERATED,49685,2930,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-e817-7687-bfc7-af67d58e29c4,unknown,544,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-98f2-7ee4-b592-59a49dc96055,unknown,402,512,FAILED,19967,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-e4fc-7361-a0dd-279d770f3009,unknown,472,512,GENERATED,70225,3652,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-6c26-7e89-b7c5-73c022a18458,unknown,427,512,GENERATED,58263,3266,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-f1c2-7390-8ca1-c377ee5dd2c5,unknown,306,512,GENERATED,44060,2725,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-0feb-7f62-9ac0-7ae172b77012,unknown,342,512,GENERATED,52877,2943,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-8f06-7ad8-bfe4-4f140f1d6f7e,unknown,224,512,GENERATED,26976,2084,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-cf13-761f-b217-da052764337d,unknown,282,512,GENERATED,38837,2531,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-5691-7c26-bdaa-17dbec9299c2,unknown,282,512,GENERATED,36417,2502,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-a6ef-7c5b-bdf8-1e4277148880,unknown,588,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-4336-7878-ba83-711161c1f7cf,unknown,350,512,FAILED,17410,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-57ad-7260-814e-94e95f5f97b8,unknown,330,512,FAILED,17456,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b05-be9f-7eb2-9e1f-6175524b6f59,unknown,478,512,GENERATED,69821,3687,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-07bd-75a3-8668-c20ab2c61083,unknown,234,512,GENERATED,29056,2184,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-4b27-703d-bd60-b22eeefe670c,unknown,320,512,GENERATED,50631,2868,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-73ca-78dd-b853-ce39b8c34121,unknown,248,512,GENERATED,31658,2298,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-5e53-7a29-9c31-faf637775f29,unknown,430,512,FAILED,22810,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-9f76-7e54-bfd8-539424eff935,unknown,570,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-0fdd-7e6a-8838-98bdef275b19,unknown,464,512,FAILED,23731,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-99d1-76ac-a06c-db0b13a03b34,unknown,262,512,GENERATED,33615,2277,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-e285-78e7-9718-eff88d780430,unknown,340,512,FAILED,423,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-8631-7659-b88b-cec27dd8269a,unknown,316,512,GENERATED,38742,2546,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-040a-7de2-a48e-a0c7b71ad578,unknown,324,512,GENERATED,47502,2830,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-a947-7e2e-bcdd-a3b63c92a5d1,unknown,676,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-ac30-7874-84e8-a1e400f56353,unknown,382,512,FAILED,20334,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-0bf1-7394-be73-038bc0d8e172,unknown,194,512,GENERATED,32216,2207,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-c4a5-7efb-b2e1-df4a8ac04c75,unknown,396,512,FAILED,20998,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b05-e875-75ed-8279-aecefe2b2f15,unknown,276,512,GENERATED,38935,2526,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-66e9-7b9c-b93e-1c08bbb791b5,unknown,242,512,GENERATED,27922,2247,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-649d-771d-87cf-94c46f3f68b5,unknown,410,512,GENERATED,61685,3338,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-2517-72d2-bec6-57b063b272e3,unknown,618,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-959c-748f-b73a-865cfd8ae8d2,unknown,530,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-5daf-7a1d-9ae5-d5a200b8186b,unknown,428,512,FAILED,21607,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-6c38-7fcc-8137-6792d1d9b11d,unknown,488,512,FAILED,3392,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b05-b723-70dd-b102-f88a298c23fb,unknown,634,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-64da-7475-91e8-ce700a24ef17,unknown,378,512,GENERATED,55246,3134,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-1c73-7198-b58f-7b1353f06a2d,unknown,336,512,GENERATED,49804,2817,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-5dcd-750d-a5ad-d0f4be6997f3,unknown,326,512,GENERATED,43288,2671,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-dfcd-746a-8b3b-a31a8bc24ea8,unknown,426,512,GENERATED,60564,3284,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-bd56-739e-aea3-eb9e4457400c,unknown,258,512,GENERATED,36537,2426,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-0bca-7dcb-b73a-a0561d05289a,unknown,285,512,GENERATED,36188,2529,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-27bc-7801-8b6e-66da30958aae,unknown,222,512,GENERATED,26920,2082,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-afcb-7088-9061-f634aa0d756d,unknown,210,512,GENERATED,29789,2121,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-f6be-7f11-ac0e-5e4ef2897ad7,unknown,406,512,FAILED,20692,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-7ef2-7a85-89c1-60b441f83d45,unknown,614,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-66fa-7b99-8771-8ba203aba238,unknown,464,512,FAILED,25764,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-f12d-7394-8625-427026d53c3c,unknown,570,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-6707-7713-bb4b-7d16c23946ce,unknown,320,512,GENERATED,41182,2705,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-5d64-7672-b69d-61530b5eb8d4,unknown,210,512,GENERATED,29653,2098,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-f15a-7505-a1eb-0a83fd5460d6,unknown,424,512,GENERATED,67321,3537,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-575c-773a-a7d4-a941450c55fd,unknown,124,512,GENERATED,15133,1395,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-42e9-7699-a6a9-559d3988cfdc,unknown,506,512,FAILED,2951,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-5db5-7aaa-90c2-c6a65db9a471,unknown,474,512,FAILED,24382,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-082f-7597-9a2b-c41ead4664fd,unknown,450,512,FAILED,22604,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-669d-728e-913d-1bf1667f8dcb,unknown,308,512,GENERATED,40692,2568,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-0e31-7451-b472-2cd38a8a943d,unknown,248,512,GENERATED,31426,2176,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-dfbd-7f00-b681-ed8201ec7202,unknown,252,512,GENERATED,30969,2258,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-95ae-71e5-88ca-5adee3d21acc,unknown,506,512,FAILED,3316,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-9837-759a-9b6e-38a9bc9fc9c0,unknown,344,512,FAILED,431,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-e554-779e-a13d-cb197fd1b389,unknown,534,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-e2f3-711f-b74c-2a1c8cdc200a,unknown,434,512,FAILED,21747,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-18da-7579-9046-77c3821a4086,unknown,242,512,GENERATED,29351,2225,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-34a2-731b-bf66-32292f897c12,unknown,386,512,FAILED,19907,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-e9f8-7c4f-bd40-7284ce3c74da,unknown,186,512,GENERATED,27912,2046,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-b67e-739c-9f13-741e3bbb1468,unknown,262,512,GENERATED,34040,2402,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-647e-79af-8821-6d1eeb3e2a18,unknown,398,512,FAILED,21028,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-6ec9-74e6-a1e3-08ef98368b53,unknown,448,512,FAILED,22606,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b05-f85b-7db2-8c37-6c55524ebead,unknown,212,512,GENERATED,34404,2310,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-fb10-7923-bfa8-a053bb9e34a3,unknown,357,512,GENERATED,48852,2921,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-5d14-750a-9fcc-4ac83ff8965a,unknown,446,512,FAILED,23898,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b05-9780-7309-b4f9-b0bdca99290a,unknown,412,512,FAILED,20742,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-9d99-7e4f-945d-1a53ae29be4c,unknown,456,512,FAILED,29641,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-f79a-7527-afa7-ddea98ff0c19,unknown,478,512,GENERATED,67769,3542,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-e00a-7b43-b2ec-523036db981c,unknown,424,512,FAILED,22828,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-7e1f-7aa2-8257-db930b869dc2,unknown,402,512,FAILED,20766,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-9a34-7f52-b338-f8a2f3455c8c,unknown,506,512,FAILED,3372,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-668a-7310-bd08-45ce0aee8176,unknown,176,512,GENERATED,20101,1788,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-13dc-7a89-98d7-7c8d6467055b,unknown,488,512,FAILED,3328,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-87e1-7547-b9c5-fb9ba23eb444,unknown,458,512,GENERATED,67221,3536,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-287d-7aab-8d1e-ef8260dcfd11,unknown,324,512,GENERATED,46723,2829,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-d7b5-7391-86f1-fa9d66bbd629,unknown,176,512,GENERATED,21795,1820,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-9da7-7f60-9bd2-fc985cf2e54e,unknown,538,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-dbd4-75b9-ba70-68ea714308a4,unknown,338,512,GENERATED,49521,2932,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-a1b6-7f35-94df-d64c7c034e65,unknown,310,512,GENERATED,44129,2775,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-ae55-7a4c-a9e5-e31169e01431,unknown,300,512,GENERATED,41521,2618,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-f74e-762d-9f91-8f54ac08e98a,unknown,460,512,GENERATED,64494,3440,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-c34e-71b8-98d1-450ee7a451cd,unknown,492,512,GENERATED,74326,3790,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-c8a5-7703-aafc-9099c3cabe77,unknown,250,512,GENERATED,30053,2244,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-6eb7-7ac6-86d0-66c3b2565da4,unknown,390,512,FAILED,21022,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-212e-7b19-af86-a5e4f7139de6,unknown,254,512,GENERATED,29606,2292,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-31d5-71eb-ad7f-41febe38119a,unknown,296,512,GENERATED,38481,2594,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-91e5-7c67-a4fe-5b1b897c9163,unknown,520,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-4ef6-7a14-a674-a0c4295921b7,unknown,312,512,GENERATED,46846,2707,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-89a1-70f5-b5c5-81c99067183a,unknown,448,512,FAILED,23806,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-20f8-7dd4-a789-40bd672ac78c,unknown,331,512,GENERATED,41251,2670,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-3cf1-7ab4-82fd-99a06a809068,unknown,454,512,FAILED,26210,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-77ed-7f17-bcef-454c002e7fb1,unknown,428,512,FAILED,22752,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-73e4-7051-86b3-66e7ed74f12b,unknown,446,512,FAILED,23804,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-f753-7033-bb4f-c49355de5281,unknown,236,512,GENERATED,32004,2230,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-86bc-7a4b-9206-bbd0d9f5baa6,unknown,404,512,GENERATED,57323,3173,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-65f4-79b6-be8f-39a1b04a29f2,unknown,350,512,FAILED,18484,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b05-ff65-7ddc-be8a-45f83d451306,unknown,396,512,GENERATED,54539,3079,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-066c-769d-b3d9-d92fdb9a3b6b,unknown,344,512,FAILED,18336,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-ce80-76a3-ae0e-7b046ec8a7b7,unknown,138,512,GENERATED,16533,1494,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-9785-7330-8835-c7a3dcf22044,unknown,364,512,GENERATED,55738,3065,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-d0c0-7881-8a65-073a5f3e8401,unknown,220,512,GENERATED,25254,2038,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-984f-77f1-a20c-20c7d664b875,unknown,300,512,GENERATED,39116,2631,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-52c4-7873-a687-28fdf028f816,unknown,264,512,GENERATED,36694,2429,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-2d0d-7a4a-9a1d-40afadacf8a8,unknown,614,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-1907-7828-98b7-5558b472cbd9,unknown,408,512,GENERATED,57378,3254,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-6722-76ca-95cb-c0383bbe250d,unknown,280,512,GENERATED,36272,2440,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-803f-7541-ab2a-940d2ecdec15,unknown,414,512,FAILED,20776,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-6c2f-784e-acac-ac862473883e,unknown,458,512,GENERATED,67224,3536,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-3cf6-733a-94ee-b034131f6bde,unknown,478,512,FAILED,24362,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-3fa3-7aab-bc1e-18e116bd0eb0,unknown,380,512,GENERATED,51787,3104,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-95c7-77fa-a848-e76444638e44,unknown,426,512,FAILED,21551,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-8dc5-7d26-9084-07138a3a40e7,unknown,294,512,GENERATED,41365,2639,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-5dd4-7cec-8889-4fc581e99abd,unknown,457,512,GENERATED,64608,3468,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-656d-78a3-877c-fbb7bfd171e1,unknown,344,512,GENERATED,52584,2909,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-9195-7ca8-861d-9422f0405c66,unknown,356,512,GENERATED,52343,3029,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-1919-7bc5-ab21-04d8a1fff4a6,unknown,598,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-5455-7cce-94c9-6c3eb28fe23a,unknown,206,512,GENERATED,23265,1932,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-a98a-7a7d-b02e-909eb0fd8285,unknown,386,512,FAILED,19178,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-3ace-75f0-926c-7930eaf9e24e,unknown,280,512,GENERATED,38936,2553,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-07d8-78e0-8134-28b104cf8dc9,unknown,110,512,GENERATED,13770,1337,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-28e6-77fb-aa8c-402045f0d306,unknown,153,512,GENERATED,18283,1557,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-b8ef-79f1-9b52-5c3b4eac2db8,unknown,378,512,GENERATED,49333,2944,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-0bda-7033-ba9b-9f40bde859b8,unknown,468,512,FAILED,27233,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-a66d-7845-a353-29458eca91a1,unknown,346,512,GENERATED,52644,2911,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-780b-7ab0-b2e8-173d6d70e83c,unknown,490,512,GENERATED,73739,3752,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-dbca-7bb8-bc7a-8106dc372c27,unknown,414,512,FAILED,21886,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-1022-7c4b-9dfe-7e6d63b81572,unknown,264,512,GENERATED,33846,2328,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-660c-7156-af78-256b44c20eb1,unknown,240,512,GENERATED,27774,2100,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-5231-7d80-8708-2ce1bbf6335a,unknown,480,512,FAILED,24414,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-ee60-7846-b9da-8a47e0192466,unknown,334,512,GENERATED,42856,2784,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-44ef-7a2b-818a-8a2d089777e2,unknown,340,512,GENERATED,45896,2775,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-3491-7c03-aae3-da37f10cbe18,unknown,346,512,FAILED,18432,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-a202-704d-b011-02d5b8fe3ec8,unknown,346,512,GENERATED,56362,3062,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-322a-738e-9418-9eb57d538a31,unknown,556,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-3c53-738f-85c5-baadef82c45d,unknown,492,512,FAILED,3310,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-251c-79cc-8c6c-ba8e91ed7530,unknown,606,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-c089-78a2-b7e3-120521537650,unknown,210,512,GENERATED,25076,1982,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-f8bd-7ce9-9dba-3bb4c755e766,unknown,428,512,FAILED,22808,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-a6cc-7df0-945e-3599bb8a8f18,unknown,718,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b06-1ff3-7cf7-b43f-82d24c590e98,unknown,334,512,GENERATED,41538,2696,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-df76-7c13-ba31-aa130b084b76,unknown,526,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-da99-7b0d-a885-dfd470c8f026,unknown,300,512,GENERATED,38735,2588,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-d4a0-737d-bfc5-037062be8ffd,unknown,215,512,GENERATED,25577,2009,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-5d3b-742c-ad2f-fc6fd92a9da8,unknown,264,512,GENERATED,31905,2292,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-430b-7ad2-8a94-dcc78a8b3e02,unknown,394,512,FAILED,21002,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-89bc-7ea2-8814-3bde027228b3,unknown,309,512,GENERATED,41061,2686,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-4e8b-7440-9a2f-100c9f545ab7,unknown,430,512,FAILED,22810,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-eec3-7e6a-acf6-e77b39e16dc1,unknown,432,512,FAILED,22858,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b05-9738-7991-bd2f-96be59be46bd,unknown,394,512,GENERATED,52230,3047,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-960e-7c94-b5f1-94c5264ea8c3,unknown,304,512,GENERATED,38569,2483,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-256c-768b-aad0-9375dad72424,unknown,330,512,GENERATED,49789,2811,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-56e7-78fe-94f7-ad39f7475582,unknown,200,512,GENERATED,27955,2059,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-d1de-7681-8847-d32f281936f5,unknown,412,512,GENERATED,64863,3315,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-b73d-74dd-9026-b5e7f849fd53,unknown,300,512,GENERATED,38453,2479,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-862a-7c80-9fcb-3ae930adb8a9,unknown,224,512,GENERATED,31744,2213,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-1360-7344-86f3-0dab9d925cea,unknown,424,512,GENERATED,68087,3410,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-0762-76fb-a1b9-e5abdb70719d,unknown,424,512,FAILED,21767,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-986e-7821-aa94-761187b7562a,unknown,360,512,FAILED,19202,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-db0a-7e63-97e1-86e269b97400,unknown,150,512,GENERATED,20105,1569,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-d65e-791b-926b-7cd964d7c15c,unknown,326,512,GENERATED,46793,2832,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-dfa0-7b57-8195-afc196f1d565,unknown,236,512,GENERATED,32098,2257,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-2144-718d-81af-9fcfb9cdcd58,unknown,318,512,GENERATED,44165,2720,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-7b4c-7d1d-a10e-622e06b57c7d,unknown,346,512,GENERATED,46212,2908,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b09-c536-76ea-b809-9c4ab3feb650,unknown,340,512,GENERATED,49557,2928,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b07-31b1-7005-abe5-2f0fb20f976a,unknown,444,512,FAILED,23702,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b09-1006-7612-a791-038d0edbbcaa,unknown,364,512,GENERATED,49039,2930,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b06-ff04-7faf-af1b-5a1e31c5fe94,unknown,368,512,FAILED,19230,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b07-3a91-7131-ba8b-02ff64005f0d,unknown,344,512,GENERATED,49631,2933,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-c8bf-7f11-a677-c1202fc2e138,unknown,126,512,GENERATED,16838,1497,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b05-f098-7187-aece-03a222eda0a7,unknown,480,512,FAILED,25698,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,historical200,01a07b08-87d4-7f7c-b055-d34abc2ceb65,unknown,345,512,GENERATED,43812,2768,True,True,True,,SCORED
+v3_c512_n32,historical200,01a07b08-b8f0-7a72-b4b8-73ce1658b3d7,unknown,522,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03984-adc7-7d66-b09f-75120bf4c4c8,acid_base,264,512,GENERATED,39163,2514,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-1178-7170-85fe-377121f32c94,acid_base,194,512,GENERATED,27767,2037,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-ea7a-7e7d-9ba7-b430dcbc52b0,addition,194,512,GENERATED,23669,1829,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-057a-7be5-a992-11fad42e6cd9,addition,348,512,GENERATED,43932,2789,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-c260-7998-a811-fb7b6a11d3a6,condensation,336,512,GENERATED,52740,2908,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-2d67-73d8-a1e0-c439388e5d4b,condensation,168,512,GENERATED,21822,1742,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-77f0-7b69-8644-f2ed1e812553,cycloaddition,291,512,GENERATED,34427,2499,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03984-f7d6-7607-ab8e-b4e532025a20,cycloaddition,215,512,GENERATED,25852,2088,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-149c-7f6a-97c3-b7fccbaebed5,elimination,179,512,GENERATED,20906,1724,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-d3ee-7519-bb72-d7542f812b20,elimination,241,512,GENERATED,28346,2131,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-6121-740f-9a13-0db890a2469b,hydrolysis_hydration,149,512,GENERATED,18225,1598,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-4efc-78f5-b146-3fd8136daf34,hydrolysis_hydration,115,512,GENERATED,15398,1436,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-0cb0-7823-bdef-cc9e49cf2267,olefination,463,512,GENERATED,96309,4010,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-b0d4-77e5-9458-39a2016354ff,olefination,549,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03986-b353-7961-a1f1-94264e06e523,oxidation_reduction,471,512,GENERATED,70540,3684,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-4f42-7834-b3ac-ec06ae241f92,oxidation_reduction,115,512,GENERATED,17149,1354,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03984-b4ba-784f-a374-553469532e63,rearrangement,357,512,GENERATED,48931,2925,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-471c-7867-8cba-2077d1cd92d2,rearrangement,391,512,GENERATED,54625,3139,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-27a5-77d4-8329-e6d66161f2a8,substitution,568,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03986-a483-71f1-a0e3-000913d52056,substitution,298,512,GENERATED,41567,2682,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-6cec-72eb-a06e-43bf2e628f20,substitution,364,512,GENERATED,55535,3128,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-3d48-7beb-aaa1-adfe4547ffee,substitution,484,512,GENERATED,78430,3832,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-ba73-7bf3-a6f2-0d5cb1aed1df,substitution,342,512,FAILED,18428,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03986-94f1-777c-bfee-a3e1314a1ad5,substitution,160,512,GENERATED,20122,1717,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-dcd3-778e-ab97-3d2e1ef6b6c0,substitution,410,512,GENERATED,57351,3235,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-2d83-7fc0-8848-fbdd26512a2d,substitution,294,512,FAILED,14093,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03985-7e15-7870-8394-4f2db0b1f794,substitution,636,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03987-ba33-7ff1-8718-a1b4454b7d7c,substitution,456,512,FAILED,24564,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03984-f133-7fe9-aeaa-5445c324e4b5,substitution,330,512,GENERATED,44147,2794,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-db69-70ee-bde3-c609503678a3,condensation,410,512,GENERATED,57488,3183,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-a0da-7fe3-8bec-271e441ca756,condensation,428,512,GENERATED,68168,3416,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-4f06-7abd-b0d3-d96e6e73a043,condensation,178,512,GENERATED,23648,1842,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-2249-7f15-bd15-745cb0c18c60,substitution,244,512,GENERATED,31745,2250,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-ab41-78f2-a12f-4663500d1ed8,substitution,328,512,GENERATED,46672,2853,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03984-ad84-7513-a54f-e9597c5dd9f3,substitution,178,512,GENERATED,21632,1773,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03984-72ce-77af-8447-85b678ad6603,substitution,409,512,GENERATED,55170,3171,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-051a-7ed6-9d72-fb0fa3cc6458,substitution,290,512,GENERATED,42310,2635,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-754c-7ea8-84f2-db7a24d002dd,condensation,262,512,GENERATED,34036,2401,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-dd43-712c-9f8b-96b6500385c9,condensation,378,512,GENERATED,51765,3103,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-1e74-78fd-9ebc-431627597483,substitution,426,512,GENERATED,60627,3296,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-f3f3-7530-804e-3c6d4a1e1135,substitution,234,512,GENERATED,29052,2183,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03984-d614-7fa2-ad19-b17095e07bbf,substitution,384,512,GENERATED,58278,3227,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-ecee-718e-a803-0e95f199e731,substitution,388,512,FAILED,21168,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03984-602e-787d-bbc7-049b6f3a7380,substitution,330,512,FAILED,17504,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03987-3555-76f7-b082-ae20ea27bac4,substitution,310,512,FAILED,16646,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03985-67d0-7148-b50e-b1bc8654a984,substitution,280,512,GENERATED,35956,2372,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03984-cf83-7eb6-97e1-b21f8b5f422a,substitution,240,512,GENERATED,36448,2472,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-2786-7c8b-8335-ac89997248e6,substitution,155,512,GENERATED,18261,1548,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03984-791a-7f10-980f-333825ed667a,condensation,318,512,GENERATED,43898,2805,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03987-1e33-75c9-9bb3-2a74c763e28d,condensation,404,512,GENERATED,64845,3309,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-b10d-7db9-92e5-c442e15a878a,addition,148,512,GENERATED,18413,1572,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-21d8-7865-ac6e-fd567e143b74,substitution,580,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03985-f85e-7d79-9104-3bf5b64280aa,substitution,362,512,FAILED,18215,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03986-0879-75e4-a4b3-9238955542aa,addition,582,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03984-b45a-7162-a2ec-8692b693aaec,substitution,308,512,GENERATED,43808,2723,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-8b88-7c8e-9d5c-d931f75967ca,substitution,384,512,FAILED,21094,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03986-94bd-759e-b8fb-37242bcbb70f,substitution,394,512,GENERATED,54722,3089,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-ec26-7412-8fcb-524a97c4f75b,substitution,134,512,GENERATED,18621,1532,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-abab-7681-ab84-e790490f7049,substitution,404,512,FAILED,21928,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03987-dc89-7dbd-ac0e-8c10cb90d13d,substitution,370,512,FAILED,20074,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03985-eaeb-7ddb-bdc4-b7cbbfc43889,addition,137,512,GENERATED,16507,1521,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03986-7493-797e-b75c-c435ef22689c,substitution,662,512,FAILED,3,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c512_n32,validation64,01a03987-cac9-7ddf-95ce-85d5993f21f9,acid_base,280,512,GENERATED,41259,2594,True,True,True,,SCORED
+v3_c512_n32,validation64,01a03985-3cf5-7cd4-97e7-22c2d94dfe97,substitution,390,512,GENERATED,54322,3134,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-2d15-77c8-a0dd-713f6a4b7995,unknown,446,1024,FAILED,22592,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-137a-7908-bb43-04630af66d56,unknown,280,1024,GENERATED,36304,2500,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-4849-75a5-a073-2d17927aea21,unknown,348,1024,GENERATED,46561,2884,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-571d-7a4c-a141-87ac6769206d,unknown,438,1024,GENERATED,63515,3486,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-bf54-7b33-b5cb-5d84e88a2db2,unknown,250,1024,GENERATED,36528,2396,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-86cb-7971-8659-212364d4c6c7,unknown,362,1024,GENERATED,48967,3003,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-5456-7534-91f3-207810d22ceb,unknown,348,1024,GENERATED,46641,2897,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-4a98-7e97-bc5b-fe8b460ac0ce,unknown,266,1024,GENERATED,31495,2237,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-6449-72c1-8fb8-36e4d3a1685b,unknown,332,1024,GENERATED,43951,2778,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-24cb-7509-88d7-a06ae4daab62,unknown,242,1024,GENERATED,39079,2560,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-df8d-7be7-95eb-9770b15e7863,unknown,550,1024,GENERATED,88284,4155,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-5dc5-712f-aac2-f643cc04d57d,unknown,200,1024,GENERATED,27942,2062,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-65ca-743c-b63c-f20a332b5091,unknown,554,1024,GENERATED,88707,4136,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-66cb-79ee-958d-0e3dce7e3ae4,unknown,242,1024,GENERATED,27536,2096,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-d832-78bd-8794-6aa31d3f42d9,unknown,468,1024,FAILED,25680,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-28ed-7c34-aa78-dc7a20ef0f60,unknown,526,1024,FAILED,28770,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-ae57-7f2d-a411-b6292ff434cf,unknown,434,1024,FAILED,21799,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-a249-77cd-b91d-360b6c04b8e7,unknown,320,1024,GENERATED,46532,2823,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-97ac-7d04-b3a0-abe8b103ed3c,unknown,252,1024,GENERATED,31551,2252,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-0408-796a-869a-eac6b4bba42e,unknown,255,1024,GENERATED,31758,2325,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-8f4f-7499-bcb9-d05b525930b4,unknown,360,1024,GENERATED,55533,3009,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-c757-7705-9356-2cfff8de73b4,unknown,240,1024,GENERATED,34508,2363,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-cee8-75ba-ae77-566ae4202060,unknown,338,1024,GENERATED,49685,2930,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-e817-7687-bfc7-af67d58e29c4,unknown,544,1024,FAILED,35405,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-98f2-7ee4-b592-59a49dc96055,unknown,402,1024,FAILED,19967,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-e4fc-7361-a0dd-279d770f3009,unknown,472,1024,GENERATED,70225,3652,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-6c26-7e89-b7c5-73c022a18458,unknown,427,1024,GENERATED,58263,3266,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-f1c2-7390-8ca1-c377ee5dd2c5,unknown,306,1024,GENERATED,44060,2725,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-0feb-7f62-9ac0-7ae172b77012,unknown,342,1024,GENERATED,52877,2943,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-8f06-7ad8-bfe4-4f140f1d6f7e,unknown,224,1024,GENERATED,26976,2084,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-cf13-761f-b217-da052764337d,unknown,282,1024,GENERATED,38837,2531,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-5691-7c26-bdaa-17dbec9299c2,unknown,282,1024,GENERATED,36417,2502,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-a6ef-7c5b-bdf8-1e4277148880,unknown,588,1024,FAILED,33098,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-4336-7878-ba83-711161c1f7cf,unknown,350,1024,FAILED,17410,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-57ad-7260-814e-94e95f5f97b8,unknown,330,1024,FAILED,17456,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b05-be9f-7eb2-9e1f-6175524b6f59,unknown,478,1024,GENERATED,69821,3687,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-07bd-75a3-8668-c20ab2c61083,unknown,234,1024,GENERATED,29056,2184,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-4b27-703d-bd60-b22eeefe670c,unknown,320,1024,GENERATED,50631,2868,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-73ca-78dd-b853-ce39b8c34121,unknown,248,1024,GENERATED,31658,2298,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-5e53-7a29-9c31-faf637775f29,unknown,430,1024,FAILED,22810,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-9f76-7e54-bfd8-539424eff935,unknown,570,1024,FAILED,31972,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-0fdd-7e6a-8838-98bdef275b19,unknown,464,1024,FAILED,23731,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-99d1-76ac-a06c-db0b13a03b34,unknown,262,1024,GENERATED,33615,2277,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-e285-78e7-9718-eff88d780430,unknown,340,1024,FAILED,423,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-8631-7659-b88b-cec27dd8269a,unknown,316,1024,GENERATED,38742,2546,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-040a-7de2-a48e-a0c7b71ad578,unknown,324,1024,GENERATED,47502,2830,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-a947-7e2e-bcdd-a3b63c92a5d1,unknown,676,1024,FAILED,358,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-ac30-7874-84e8-a1e400f56353,unknown,382,1024,FAILED,20334,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-0bf1-7394-be73-038bc0d8e172,unknown,194,1024,GENERATED,32216,2207,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-c4a5-7efb-b2e1-df4a8ac04c75,unknown,396,1024,FAILED,20998,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b05-e875-75ed-8279-aecefe2b2f15,unknown,276,1024,GENERATED,38935,2526,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-66e9-7b9c-b93e-1c08bbb791b5,unknown,242,1024,GENERATED,27922,2247,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-649d-771d-87cf-94c46f3f68b5,unknown,410,1024,GENERATED,61685,3338,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-2517-72d2-bec6-57b063b272e3,unknown,618,1024,GENERATED,114719,4614,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-959c-748f-b73a-865cfd8ae8d2,unknown,530,1024,FAILED,365,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-5daf-7a1d-9ae5-d5a200b8186b,unknown,428,1024,FAILED,21607,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-6c38-7fcc-8137-6792d1d9b11d,unknown,488,1024,FAILED,26818,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b05-b723-70dd-b102-f88a298c23fb,unknown,634,1024,FAILED,36588,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-64da-7475-91e8-ce700a24ef17,unknown,378,1024,GENERATED,55246,3134,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-1c73-7198-b58f-7b1353f06a2d,unknown,336,1024,GENERATED,49804,2817,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-5dcd-750d-a5ad-d0f4be6997f3,unknown,326,1024,GENERATED,43288,2671,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-dfcd-746a-8b3b-a31a8bc24ea8,unknown,426,1024,GENERATED,60564,3284,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-bd56-739e-aea3-eb9e4457400c,unknown,258,1024,GENERATED,36537,2426,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-0bca-7dcb-b73a-a0561d05289a,unknown,285,1024,GENERATED,36188,2529,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-27bc-7801-8b6e-66da30958aae,unknown,222,1024,GENERATED,26920,2082,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-afcb-7088-9061-f634aa0d756d,unknown,210,1024,GENERATED,29789,2121,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-f6be-7f11-ac0e-5e4ef2897ad7,unknown,406,1024,FAILED,20692,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-7ef2-7a85-89c1-60b441f83d45,unknown,614,1024,FAILED,35350,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-66fa-7b99-8771-8ba203aba238,unknown,464,1024,FAILED,25764,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-f12d-7394-8625-427026d53c3c,unknown,570,1024,GENERATED,89635,4141,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-6707-7713-bb4b-7d16c23946ce,unknown,320,1024,GENERATED,41182,2705,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-5d64-7672-b69d-61530b5eb8d4,unknown,210,1024,GENERATED,29653,2098,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-f15a-7505-a1eb-0a83fd5460d6,unknown,424,1024,GENERATED,67321,3537,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-575c-773a-a7d4-a941450c55fd,unknown,124,1024,GENERATED,15133,1395,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-42e9-7699-a6a9-559d3988cfdc,unknown,506,1024,GENERATED,77790,3888,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-5db5-7aaa-90c2-c6a65db9a471,unknown,474,1024,FAILED,24382,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-082f-7597-9a2b-c41ead4664fd,unknown,450,1024,FAILED,22604,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-669d-728e-913d-1bf1667f8dcb,unknown,308,1024,GENERATED,40692,2568,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-0e31-7451-b472-2cd38a8a943d,unknown,248,1024,GENERATED,31426,2176,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-dfbd-7f00-b681-ed8201ec7202,unknown,252,1024,GENERATED,30969,2258,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-95ae-71e5-88ca-5adee3d21acc,unknown,506,1024,FAILED,27676,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-9837-759a-9b6e-38a9bc9fc9c0,unknown,344,1024,FAILED,431,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-e554-779e-a13d-cb197fd1b389,unknown,534,1024,FAILED,293,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-e2f3-711f-b74c-2a1c8cdc200a,unknown,434,1024,FAILED,21747,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-18da-7579-9046-77c3821a4086,unknown,242,1024,GENERATED,29351,2225,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-34a2-731b-bf66-32292f897c12,unknown,386,1024,FAILED,19907,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-e9f8-7c4f-bd40-7284ce3c74da,unknown,186,1024,GENERATED,27912,2046,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-b67e-739c-9f13-741e3bbb1468,unknown,262,1024,GENERATED,34040,2402,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-647e-79af-8821-6d1eeb3e2a18,unknown,398,1024,FAILED,21028,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-6ec9-74e6-a1e3-08ef98368b53,unknown,448,1024,FAILED,22606,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b05-f85b-7db2-8c37-6c55524ebead,unknown,212,1024,GENERATED,34404,2310,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-fb10-7923-bfa8-a053bb9e34a3,unknown,357,1024,GENERATED,48852,2921,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-5d14-750a-9fcc-4ac83ff8965a,unknown,446,1024,FAILED,23898,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b05-9780-7309-b4f9-b0bdca99290a,unknown,412,1024,FAILED,20742,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-9d99-7e4f-945d-1a53ae29be4c,unknown,456,1024,FAILED,29641,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-f79a-7527-afa7-ddea98ff0c19,unknown,478,1024,GENERATED,67769,3542,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-e00a-7b43-b2ec-523036db981c,unknown,424,1024,FAILED,22828,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-7e1f-7aa2-8257-db930b869dc2,unknown,402,1024,FAILED,20766,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-9a34-7f52-b338-f8a2f3455c8c,unknown,506,1024,FAILED,27788,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-668a-7310-bd08-45ce0aee8176,unknown,176,1024,GENERATED,20101,1788,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-13dc-7a89-98d7-7c8d6467055b,unknown,488,1024,FAILED,31873,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-87e1-7547-b9c5-fb9ba23eb444,unknown,458,1024,GENERATED,67221,3536,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-287d-7aab-8d1e-ef8260dcfd11,unknown,324,1024,GENERATED,46723,2829,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-d7b5-7391-86f1-fa9d66bbd629,unknown,176,1024,GENERATED,21795,1820,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-9da7-7f60-9bd2-fc985cf2e54e,unknown,538,1024,GENERATED,85120,4088,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-dbd4-75b9-ba70-68ea714308a4,unknown,338,1024,GENERATED,49521,2932,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-a1b6-7f35-94df-d64c7c034e65,unknown,310,1024,GENERATED,44129,2775,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-ae55-7a4c-a9e5-e31169e01431,unknown,300,1024,GENERATED,41521,2618,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-f74e-762d-9f91-8f54ac08e98a,unknown,460,1024,GENERATED,64494,3440,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-c34e-71b8-98d1-450ee7a451cd,unknown,492,1024,GENERATED,74326,3790,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-c8a5-7703-aafc-9099c3cabe77,unknown,250,1024,GENERATED,30053,2244,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-6eb7-7ac6-86d0-66c3b2565da4,unknown,390,1024,FAILED,21022,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-212e-7b19-af86-a5e4f7139de6,unknown,254,1024,GENERATED,29606,2292,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-31d5-71eb-ad7f-41febe38119a,unknown,296,1024,GENERATED,38481,2594,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-91e5-7c67-a4fe-5b1b897c9163,unknown,520,1024,GENERATED,80850,3952,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-4ef6-7a14-a674-a0c4295921b7,unknown,312,1024,GENERATED,46846,2707,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-89a1-70f5-b5c5-81c99067183a,unknown,448,1024,FAILED,23806,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-20f8-7dd4-a789-40bd672ac78c,unknown,331,1024,GENERATED,41251,2670,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-3cf1-7ab4-82fd-99a06a809068,unknown,454,1024,FAILED,26210,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-77ed-7f17-bcef-454c002e7fb1,unknown,428,1024,FAILED,22752,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-73e4-7051-86b3-66e7ed74f12b,unknown,446,1024,FAILED,23804,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-f753-7033-bb4f-c49355de5281,unknown,236,1024,GENERATED,32004,2230,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-86bc-7a4b-9206-bbd0d9f5baa6,unknown,404,1024,GENERATED,57323,3173,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-65f4-79b6-be8f-39a1b04a29f2,unknown,350,1024,FAILED,18484,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b05-ff65-7ddc-be8a-45f83d451306,unknown,396,1024,GENERATED,54539,3079,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-066c-769d-b3d9-d92fdb9a3b6b,unknown,344,1024,FAILED,18336,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-ce80-76a3-ae0e-7b046ec8a7b7,unknown,138,1024,GENERATED,16533,1494,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-9785-7330-8835-c7a3dcf22044,unknown,364,1024,GENERATED,55738,3065,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-d0c0-7881-8a65-073a5f3e8401,unknown,220,1024,GENERATED,25254,2038,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-984f-77f1-a20c-20c7d664b875,unknown,300,1024,GENERATED,39116,2631,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-52c4-7873-a687-28fdf028f816,unknown,264,1024,GENERATED,36694,2429,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-2d0d-7a4a-9a1d-40afadacf8a8,unknown,614,1024,FAILED,35350,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-1907-7828-98b7-5558b472cbd9,unknown,408,1024,GENERATED,57378,3254,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-6722-76ca-95cb-c0383bbe250d,unknown,280,1024,GENERATED,36272,2440,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-803f-7541-ab2a-940d2ecdec15,unknown,414,1024,FAILED,20776,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-6c2f-784e-acac-ac862473883e,unknown,458,1024,GENERATED,67224,3536,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-3cf6-733a-94ee-b034131f6bde,unknown,478,1024,FAILED,24362,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-3fa3-7aab-bc1e-18e116bd0eb0,unknown,380,1024,GENERATED,51787,3104,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-95c7-77fa-a848-e76444638e44,unknown,426,1024,FAILED,21551,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-8dc5-7d26-9084-07138a3a40e7,unknown,294,1024,GENERATED,41365,2639,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-5dd4-7cec-8889-4fc581e99abd,unknown,457,1024,GENERATED,64608,3468,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-656d-78a3-877c-fbb7bfd171e1,unknown,344,1024,GENERATED,52584,2909,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-9195-7ca8-861d-9422f0405c66,unknown,356,1024,GENERATED,52343,3029,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-1919-7bc5-ab21-04d8a1fff4a6,unknown,598,1024,GENERATED,100194,4455,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-5455-7cce-94c9-6c3eb28fe23a,unknown,206,1024,GENERATED,23265,1932,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-a98a-7a7d-b02e-909eb0fd8285,unknown,386,1024,FAILED,19178,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-3ace-75f0-926c-7930eaf9e24e,unknown,280,1024,GENERATED,38936,2553,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-07d8-78e0-8134-28b104cf8dc9,unknown,110,1024,GENERATED,13770,1337,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-28e6-77fb-aa8c-402045f0d306,unknown,153,1024,GENERATED,18283,1557,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-b8ef-79f1-9b52-5c3b4eac2db8,unknown,378,1024,GENERATED,49333,2944,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-0bda-7033-ba9b-9f40bde859b8,unknown,468,1024,FAILED,27233,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-a66d-7845-a353-29458eca91a1,unknown,346,1024,GENERATED,52644,2911,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-780b-7ab0-b2e8-173d6d70e83c,unknown,490,1024,GENERATED,73739,3752,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-dbca-7bb8-bc7a-8106dc372c27,unknown,414,1024,FAILED,21886,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-1022-7c4b-9dfe-7e6d63b81572,unknown,264,1024,GENERATED,33846,2328,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-660c-7156-af78-256b44c20eb1,unknown,240,1024,GENERATED,27774,2100,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-5231-7d80-8708-2ce1bbf6335a,unknown,480,1024,FAILED,24414,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-ee60-7846-b9da-8a47e0192466,unknown,334,1024,GENERATED,42856,2784,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-44ef-7a2b-818a-8a2d089777e2,unknown,340,1024,GENERATED,45896,2775,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-3491-7c03-aae3-da37f10cbe18,unknown,346,1024,FAILED,18432,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-a202-704d-b011-02d5b8fe3ec8,unknown,346,1024,GENERATED,56362,3062,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-322a-738e-9418-9eb57d538a31,unknown,556,1024,FAILED,30870,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-3c53-738f-85c5-baadef82c45d,unknown,492,1024,FAILED,26654,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-251c-79cc-8c6c-ba8e91ed7530,unknown,606,1024,FAILED,32688,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-c089-78a2-b7e3-120521537650,unknown,210,1024,GENERATED,25076,1982,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-f8bd-7ce9-9dba-3bb4c755e766,unknown,428,1024,FAILED,22808,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-a6cc-7df0-945e-3599bb8a8f18,unknown,718,1024,FAILED,449,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b06-1ff3-7cf7-b43f-82d24c590e98,unknown,334,1024,GENERATED,41538,2696,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-df76-7c13-ba31-aa130b084b76,unknown,526,1024,FAILED,27299,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-da99-7b0d-a885-dfd470c8f026,unknown,300,1024,GENERATED,38735,2588,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-d4a0-737d-bfc5-037062be8ffd,unknown,215,1024,GENERATED,25577,2009,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-5d3b-742c-ad2f-fc6fd92a9da8,unknown,264,1024,GENERATED,31905,2292,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-430b-7ad2-8a94-dcc78a8b3e02,unknown,394,1024,FAILED,21002,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-89bc-7ea2-8814-3bde027228b3,unknown,309,1024,GENERATED,41061,2686,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-4e8b-7440-9a2f-100c9f545ab7,unknown,430,1024,FAILED,22810,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-eec3-7e6a-acf6-e77b39e16dc1,unknown,432,1024,FAILED,22858,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b05-9738-7991-bd2f-96be59be46bd,unknown,394,1024,GENERATED,52230,3047,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-960e-7c94-b5f1-94c5264ea8c3,unknown,304,1024,GENERATED,38569,2483,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-256c-768b-aad0-9375dad72424,unknown,330,1024,GENERATED,49789,2811,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-56e7-78fe-94f7-ad39f7475582,unknown,200,1024,GENERATED,27955,2059,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-d1de-7681-8847-d32f281936f5,unknown,412,1024,GENERATED,64863,3315,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-b73d-74dd-9026-b5e7f849fd53,unknown,300,1024,GENERATED,38453,2479,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-862a-7c80-9fcb-3ae930adb8a9,unknown,224,1024,GENERATED,31744,2213,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-1360-7344-86f3-0dab9d925cea,unknown,424,1024,GENERATED,68087,3410,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-0762-76fb-a1b9-e5abdb70719d,unknown,424,1024,FAILED,21767,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-986e-7821-aa94-761187b7562a,unknown,360,1024,FAILED,19202,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-db0a-7e63-97e1-86e269b97400,unknown,150,1024,GENERATED,20105,1569,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-d65e-791b-926b-7cd964d7c15c,unknown,326,1024,GENERATED,46793,2832,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-dfa0-7b57-8195-afc196f1d565,unknown,236,1024,GENERATED,32098,2257,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-2144-718d-81af-9fcfb9cdcd58,unknown,318,1024,GENERATED,44165,2720,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-7b4c-7d1d-a10e-622e06b57c7d,unknown,346,1024,GENERATED,46212,2908,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b09-c536-76ea-b809-9c4ab3feb650,unknown,340,1024,GENERATED,49557,2928,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b07-31b1-7005-abe5-2f0fb20f976a,unknown,444,1024,FAILED,23702,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b09-1006-7612-a791-038d0edbbcaa,unknown,364,1024,GENERATED,49039,2930,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b06-ff04-7faf-af1b-5a1e31c5fe94,unknown,368,1024,FAILED,19230,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b07-3a91-7131-ba8b-02ff64005f0d,unknown,344,1024,GENERATED,49631,2933,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-c8bf-7f11-a677-c1202fc2e138,unknown,126,1024,GENERATED,16838,1497,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b05-f098-7187-aece-03a222eda0a7,unknown,480,1024,FAILED,25698,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,historical200,01a07b08-87d4-7f7c-b055-d34abc2ceb65,unknown,345,1024,GENERATED,43812,2768,True,True,True,,SCORED
+v3_c1024_n64,historical200,01a07b08-b8f0-7a72-b4b8-73ce1658b3d7,unknown,522,1024,FAILED,27319,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03984-adc7-7d66-b09f-75120bf4c4c8,acid_base,264,1024,GENERATED,39163,2514,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-1178-7170-85fe-377121f32c94,acid_base,194,1024,GENERATED,27767,2037,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-ea7a-7e7d-9ba7-b430dcbc52b0,addition,194,1024,GENERATED,23669,1829,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-057a-7be5-a992-11fad42e6cd9,addition,348,1024,GENERATED,43932,2789,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-c260-7998-a811-fb7b6a11d3a6,condensation,336,1024,GENERATED,52740,2908,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-2d67-73d8-a1e0-c439388e5d4b,condensation,168,1024,GENERATED,21822,1742,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-77f0-7b69-8644-f2ed1e812553,cycloaddition,291,1024,GENERATED,34427,2499,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-f7d6-7607-ab8e-b4e532025a20,cycloaddition,215,1024,GENERATED,25852,2088,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-149c-7f6a-97c3-b7fccbaebed5,elimination,179,1024,GENERATED,20906,1724,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-d3ee-7519-bb72-d7542f812b20,elimination,241,1024,GENERATED,28346,2131,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-6121-740f-9a13-0db890a2469b,hydrolysis_hydration,149,1024,GENERATED,18225,1598,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-4efc-78f5-b146-3fd8136daf34,hydrolysis_hydration,115,1024,GENERATED,15398,1436,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-0cb0-7823-bdef-cc9e49cf2267,olefination,463,1024,GENERATED,96309,4010,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-b0d4-77e5-9458-39a2016354ff,olefination,549,1024,GENERATED,117362,4510,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-b353-7961-a1f1-94264e06e523,oxidation_reduction,471,1024,GENERATED,70540,3684,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-4f42-7834-b3ac-ec06ae241f92,oxidation_reduction,115,1024,GENERATED,17149,1354,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-b4ba-784f-a374-553469532e63,rearrangement,357,1024,GENERATED,48931,2925,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-471c-7867-8cba-2077d1cd92d2,rearrangement,391,1024,GENERATED,54625,3139,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-27a5-77d4-8329-e6d66161f2a8,substitution,568,1024,FAILED,30434,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03986-a483-71f1-a0e3-000913d52056,substitution,298,1024,GENERATED,41567,2682,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-6cec-72eb-a06e-43bf2e628f20,substitution,364,1024,GENERATED,55535,3128,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-3d48-7beb-aaa1-adfe4547ffee,substitution,484,1024,GENERATED,78430,3832,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-ba73-7bf3-a6f2-0d5cb1aed1df,substitution,342,1024,FAILED,18428,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03986-94f1-777c-bfee-a3e1314a1ad5,substitution,160,1024,GENERATED,20122,1717,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-dcd3-778e-ab97-3d2e1ef6b6c0,substitution,410,1024,GENERATED,57351,3235,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-2d83-7fc0-8848-fbdd26512a2d,substitution,294,1024,FAILED,14093,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03985-7e15-7870-8394-4f2db0b1f794,substitution,636,1024,FAILED,34850,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03987-ba33-7ff1-8718-a1b4454b7d7c,substitution,456,1024,FAILED,24564,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03984-f133-7fe9-aeaa-5445c324e4b5,substitution,330,1024,GENERATED,44147,2794,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-db69-70ee-bde3-c609503678a3,condensation,410,1024,GENERATED,57488,3183,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-a0da-7fe3-8bec-271e441ca756,condensation,428,1024,GENERATED,68168,3416,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-4f06-7abd-b0d3-d96e6e73a043,condensation,178,1024,GENERATED,23648,1842,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-2249-7f15-bd15-745cb0c18c60,substitution,244,1024,GENERATED,31745,2250,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-ab41-78f2-a12f-4663500d1ed8,substitution,328,1024,GENERATED,46672,2853,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-ad84-7513-a54f-e9597c5dd9f3,substitution,178,1024,GENERATED,21632,1773,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-72ce-77af-8447-85b678ad6603,substitution,409,1024,GENERATED,55170,3171,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-051a-7ed6-9d72-fb0fa3cc6458,substitution,290,1024,GENERATED,42310,2635,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-754c-7ea8-84f2-db7a24d002dd,condensation,262,1024,GENERATED,34036,2401,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-dd43-712c-9f8b-96b6500385c9,condensation,378,1024,GENERATED,51765,3103,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-1e74-78fd-9ebc-431627597483,substitution,426,1024,GENERATED,60627,3296,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-f3f3-7530-804e-3c6d4a1e1135,substitution,234,1024,GENERATED,29052,2183,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-d614-7fa2-ad19-b17095e07bbf,substitution,384,1024,GENERATED,58278,3227,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-ecee-718e-a803-0e95f199e731,substitution,388,1024,FAILED,21168,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03984-602e-787d-bbc7-049b6f3a7380,substitution,330,1024,FAILED,17504,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03987-3555-76f7-b082-ae20ea27bac4,substitution,310,1024,FAILED,16646,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03985-67d0-7148-b50e-b1bc8654a984,substitution,280,1024,GENERATED,35956,2372,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-cf83-7eb6-97e1-b21f8b5f422a,substitution,240,1024,GENERATED,36448,2472,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-2786-7c8b-8335-ac89997248e6,substitution,155,1024,GENERATED,18261,1548,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-791a-7f10-980f-333825ed667a,condensation,318,1024,GENERATED,43898,2805,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03987-1e33-75c9-9bb3-2a74c763e28d,condensation,404,1024,GENERATED,64845,3309,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-b10d-7db9-92e5-c442e15a878a,addition,148,1024,GENERATED,18413,1572,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-21d8-7865-ac6e-fd567e143b74,substitution,580,1024,FAILED,553,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03985-f85e-7d79-9104-3bf5b64280aa,substitution,362,1024,FAILED,18215,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03986-0879-75e4-a4b3-9238955542aa,addition,582,1024,GENERATED,93758,4243,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03984-b45a-7162-a2ec-8692b693aaec,substitution,308,1024,GENERATED,43808,2723,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-8b88-7c8e-9d5c-d931f75967ca,substitution,384,1024,FAILED,21094,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03986-94bd-759e-b8fb-37242bcbb70f,substitution,394,1024,GENERATED,54722,3089,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-ec26-7412-8fcb-524a97c4f75b,substitution,134,1024,GENERATED,18621,1532,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-abab-7681-ab84-e790490f7049,substitution,404,1024,FAILED,21928,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03987-dc89-7dbd-ac0e-8c10cb90d13d,substitution,370,1024,FAILED,20074,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03985-eaeb-7ddb-bdc4-b7cbbfc43889,addition,137,1024,GENERATED,16507,1521,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03986-7493-797e-b75c-c435ef22689c,substitution,662,1024,FAILED,38986,0,False,False,False,Neural rejection: unsupported input; count as failure.,SCORED
+v3_c1024_n64,validation64,01a03987-cac9-7ddf-95ce-85d5993f21f9,acid_base,280,1024,GENERATED,41259,2594,True,True,True,,SCORED
+v3_c1024_n64,validation64,01a03985-3cf5-7cd4-97e7-22c2d94dfe97,substitution,390,1024,GENERATED,54322,3134,True,True,True,,SCORED

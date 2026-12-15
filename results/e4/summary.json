@@ -1,0 +1,774 @@
+{
+  "status": "E4_ALL_THREE_INDEPENDENT_RUNS_AND_TRANSFER_VERIFIED",
+  "protocol_sha256": "ed0767a899b3336c13266feaaa94381ffae5bfa39ab2444f04c43389aad961ad",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "independent_editors": 3,
+  "rows": [
+    {
+      "editor": "author",
+      "gravity_scale": 1.0,
+      "answer_sha256": "dc295adb701bb943a6a324fd7fd4aeb97bb69a2d8fb73b9472e3a9371275f959",
+      "result_sha256": "1ebf787e45284b5f03767b2cdb786e1351591d4e3ddc54f37597d5816db9da35",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "b58b2ab01633a118252e3543c27d57feb9608694bf6aee5321da7d31a4abe26e",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.15182749112136662,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0099618434906006,
+            "green_x": 1.7607465982437134,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.15195973217487335
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "2d07c0b099164a8a4b60b179739d3ae01e6c9cd8bc6eaf14076e64183e916e16"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 1024,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 1.0,
+          "mean_return": 1.3738481402397156,
+          "mean_length": 73.0,
+          "greedy": {
+            "body_x": 0.8597983717918396,
+            "green_x": 0.5957176089286804,
+            "length": 73,
+            "outcome": 1,
+            "return": 1.3738480806350708
+          },
+          "success_wilson95": [
+            0.9962624591182144,
+            1.0
+          ],
+          "episodes_sha256": "4354310a2f2d7482ce47d0fbf9b827e8dde419dd753611f4a5e752923fad05ae"
+        }
+      },
+      "paired_success_difference": 1,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "author",
+      "gravity_scale": 0.8,
+      "answer_sha256": "dc295adb701bb943a6a324fd7fd4aeb97bb69a2d8fb73b9472e3a9371275f959",
+      "result_sha256": "b96ec01e683b5d7097cf56440a67c1199e1f5e014d28064498c1ecc38559880d",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "fa07b189e52443aff6365adf46731a1169b270d974cb11bb741c6024239343a3",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1018,
+            "success": 0,
+            "red": 6,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.11683755347621627,
+          "mean_length": 254.7783203125,
+          "greedy": {
+            "body_x": 2.0943994522094727,
+            "green_x": 1.8530683517456055,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.1339309960603714
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "cb950ec85a8c7df6040ca2a984c0c9b0bc5a81ae8e69f5e0f5ea3f19bce87894"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 1024,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 1.0,
+          "mean_return": 1.3728125299094245,
+          "mean_length": 78.9853515625,
+          "greedy": {
+            "body_x": 0.848138153553009,
+            "green_x": 0.5982510447502136,
+            "length": 79,
+            "outcome": 1,
+            "return": 1.3732883930206299
+          },
+          "success_wilson95": [
+            0.9962624591182144,
+            1.0
+          ],
+          "episodes_sha256": "b37402f69c7b580c1956e998dc2b9c42b673b76b6ee5f2ddbe8c7675134203fb"
+        }
+      },
+      "paired_success_difference": 1,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "author",
+      "gravity_scale": 1.2,
+      "answer_sha256": "dc295adb701bb943a6a324fd7fd4aeb97bb69a2d8fb73b9472e3a9371275f959",
+      "result_sha256": "30d32564ae3f665bfd43393905683e8952190a6dbab318876e66d57f661f2a65",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "405018b99e0c7fd6e6908e70ae12815ee6d7a780a2018389c97f8fc9f937daee",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.13392025939538144,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0975594520568848,
+            "green_x": 1.8586468696594238,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.13277308642864227
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "a8faa433cc48ef415956aac5ce59660163bcc4561d2ab58abda5ddfe1d157a17"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.6996195316314697,
+          "mean_length": 64.0,
+          "greedy": {
+            "body_x": 1.2511272430419922,
+            "green_x": 1.018174409866333,
+            "length": 64,
+            "outcome": 2,
+            "return": -0.6996188163757324
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "d053a6b6b62ff4eee4e1c3632c66da9c97c2ebd29f6465f0ef76f03c7b37edb5"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r1",
+      "gravity_scale": 1.0,
+      "answer_sha256": "4356fea585654348fec6248fac1c8ab63fb42c7c3390d95d93905167da58f607",
+      "result_sha256": "c4b3eb6f01e3442d661ec3655e0d30d7595e99bee35021a62e2bc96c5266a78c",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "3a6e3f46f1ae32e7c181bd810b7231aa0dca171bc86ab93d801ba0c3dd2076bf",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.15182749112136662,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0099618434906006,
+            "green_x": 1.7607465982437134,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.15195973217487335
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "2d07c0b099164a8a4b60b179739d3ae01e6c9cd8bc6eaf14076e64183e916e16"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7714114992995746,
+          "mean_length": 33.00390625,
+          "greedy": {
+            "body_x": 1.5940157175064087,
+            "green_x": 1.3879486322402954,
+            "length": 33,
+            "outcome": 2,
+            "return": -0.7714179754257202
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "1d6ad3efeb991dd1e479c4ef1e689e398b32c778e56a5166d50fa967d262923d"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r1",
+      "gravity_scale": 0.8,
+      "answer_sha256": "4356fea585654348fec6248fac1c8ab63fb42c7c3390d95d93905167da58f607",
+      "result_sha256": "af41decc2714b5497f7dd5c25c281d301a2bf8f1065915f28be00fd9e36d8c25",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "3eca90209689b03660450bed89b1fa162e260207cd93276e41f3afd5d49274de",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1018,
+            "success": 0,
+            "red": 6,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.11683755347621627,
+          "mean_length": 254.7783203125,
+          "greedy": {
+            "body_x": 2.0943994522094727,
+            "green_x": 1.8530683517456055,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.1339309960603714
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "cb950ec85a8c7df6040ca2a984c0c9b0bc5a81ae8e69f5e0f5ea3f19bce87894"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7591111002257094,
+          "mean_length": 36.0302734375,
+          "greedy": {
+            "body_x": 1.5485318899154663,
+            "green_x": 1.3281824588775635,
+            "length": 36,
+            "outcome": 2,
+            "return": -0.7591309547424316
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "8f30f3ed9a54823093d2c6db0aa00a2bf1561838fc6e263e39766bcde9dd9ef1"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r1",
+      "gravity_scale": 1.2,
+      "answer_sha256": "4356fea585654348fec6248fac1c8ab63fb42c7c3390d95d93905167da58f607",
+      "result_sha256": "125bb5ef0addd9fea9b60e909c7c548a54de6fc473e3ae8b9abd6b7a36b446ef",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "f67097c03b5354176973381d3b4eaa0c91cf10eeb3a03f691a8980c5bfa88209",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.13392025939538144,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0975594520568848,
+            "green_x": 1.8586468696594238,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.13277308642864227
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "a8faa433cc48ef415956aac5ce59660163bcc4561d2ab58abda5ddfe1d157a17"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7775142050813884,
+          "mean_length": 31.9306640625,
+          "greedy": {
+            "body_x": 1.621281385421753,
+            "green_x": 1.4192675352096558,
+            "length": 32,
+            "outcome": 2,
+            "return": -0.777719259262085
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "191c4ae3a63ee4a51fab0e94fd4302d2f5b50a6071572ae4064be858426f9319"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r2",
+      "gravity_scale": 1.0,
+      "answer_sha256": "7a331663216eda7c69a338a8fcc850108195aaa6c3f49c819dcaa98c7ee3e415",
+      "result_sha256": "ce24916b4b4766266d2459871cc32b6205b8b0e82f8a4dff95e6df925a175ba2",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "792799a6994123fbda3dc3eb1a119edf922335a533fd081439cf5b02d63e14c0",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.15182749112136662,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0099618434906006,
+            "green_x": 1.7607465982437134,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.15195973217487335
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "2d07c0b099164a8a4b60b179739d3ae01e6c9cd8bc6eaf14076e64183e916e16"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7714114992995746,
+          "mean_length": 33.00390625,
+          "greedy": {
+            "body_x": 1.5940157175064087,
+            "green_x": 1.3879486322402954,
+            "length": 33,
+            "outcome": 2,
+            "return": -0.7714179754257202
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "1d6ad3efeb991dd1e479c4ef1e689e398b32c778e56a5166d50fa967d262923d"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r2",
+      "gravity_scale": 0.8,
+      "answer_sha256": "7a331663216eda7c69a338a8fcc850108195aaa6c3f49c819dcaa98c7ee3e415",
+      "result_sha256": "720216a400c784dc9a8effabe5d52920becffc32e3d0dde465c5d560bf5a9699",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "ce37cf6ee5ee1d38eafe6240ebcac015087df367bd9a2da526bc58bb067ade18",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1018,
+            "success": 0,
+            "red": 6,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.11683755347621627,
+          "mean_length": 254.7783203125,
+          "greedy": {
+            "body_x": 2.0943994522094727,
+            "green_x": 1.8530683517456055,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.1339309960603714
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "cb950ec85a8c7df6040ca2a984c0c9b0bc5a81ae8e69f5e0f5ea3f19bce87894"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7591111002257094,
+          "mean_length": 36.0302734375,
+          "greedy": {
+            "body_x": 1.5485318899154663,
+            "green_x": 1.3281824588775635,
+            "length": 36,
+            "outcome": 2,
+            "return": -0.7591309547424316
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "8f30f3ed9a54823093d2c6db0aa00a2bf1561838fc6e263e39766bcde9dd9ef1"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r2",
+      "gravity_scale": 1.2,
+      "answer_sha256": "7a331663216eda7c69a338a8fcc850108195aaa6c3f49c819dcaa98c7ee3e415",
+      "result_sha256": "5ff3cb626a10f8332666b8d9f9e8758db1de7175a0f750ec30fdfb1d738497f2",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "9c9ef07a37a4bc289c1516a2ae10f1f61a55eceac4c77e358a4997097d1105ce",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.13392025939538144,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0975594520568848,
+            "green_x": 1.8586468696594238,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.13277308642864227
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "a8faa433cc48ef415956aac5ce59660163bcc4561d2ab58abda5ddfe1d157a17"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7775142050813884,
+          "mean_length": 31.9306640625,
+          "greedy": {
+            "body_x": 1.621281385421753,
+            "green_x": 1.4192675352096558,
+            "length": 32,
+            "outcome": 2,
+            "return": -0.777719259262085
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "191c4ae3a63ee4a51fab0e94fd4302d2f5b50a6071572ae4064be858426f9319"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r3",
+      "gravity_scale": 1.0,
+      "answer_sha256": "209519ea437debcf940281ce215fe72fe8d14188406a0431cc6417957e15ab27",
+      "result_sha256": "9ea645d94162e5728f97b43919935e5380fbe982e8c117bae131b4ea42fe47d9",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "bb652873ddc08ecb5f57eb07e7f68fd12e5590f23ef181064f5ca6460a50561f",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.15182749112136662,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0099618434906006,
+            "green_x": 1.7607465982437134,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.15195973217487335
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "2d07c0b099164a8a4b60b179739d3ae01e6c9cd8bc6eaf14076e64183e916e16"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7714114992995746,
+          "mean_length": 33.00390625,
+          "greedy": {
+            "body_x": 1.5940157175064087,
+            "green_x": 1.3879486322402954,
+            "length": 33,
+            "outcome": 2,
+            "return": -0.7714179754257202
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "1d6ad3efeb991dd1e479c4ef1e689e398b32c778e56a5166d50fa967d262923d"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r3",
+      "gravity_scale": 0.8,
+      "answer_sha256": "209519ea437debcf940281ce215fe72fe8d14188406a0431cc6417957e15ab27",
+      "result_sha256": "df72ca93a6d7bc7ee99482300b8b239b859b91a192bdbde150222602a19db18f",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "2af3e8039d5438ea581ea7c8039316d4ee42fd9243aa696b6a05973ca22ce344",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1018,
+            "success": 0,
+            "red": 6,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.11683755347621627,
+          "mean_length": 254.7783203125,
+          "greedy": {
+            "body_x": 2.0943994522094727,
+            "green_x": 1.8530683517456055,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.1339309960603714
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "cb950ec85a8c7df6040ca2a984c0c9b0bc5a81ae8e69f5e0f5ea3f19bce87894"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7591111002257094,
+          "mean_length": 36.0302734375,
+          "greedy": {
+            "body_x": 1.5485318899154663,
+            "green_x": 1.3281824588775635,
+            "length": 36,
+            "outcome": 2,
+            "return": -0.7591309547424316
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "8f30f3ed9a54823093d2c6db0aa00a2bf1561838fc6e263e39766bcde9dd9ef1"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    },
+    {
+      "editor": "r3",
+      "gravity_scale": 1.2,
+      "answer_sha256": "209519ea437debcf940281ce215fe72fe8d14188406a0431cc6417957e15ab27",
+      "result_sha256": "5058f28b6f530002b321109c3dcd5096e3bf7ab0f44b2e596e6274297a448733",
+      "status": "E4_PAIRED_LEDGER_VERIFIED",
+      "contract_sha256": "a3ecce51ea21f7908413c58feea747cb3720bc21cc5453ec23c4e3f1b7922622",
+      "arms": {
+        "base": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 1024,
+            "success": 0,
+            "red": 0,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": 0.13392025939538144,
+          "mean_length": 256.0,
+          "greedy": {
+            "body_x": 2.0975594520568848,
+            "green_x": 1.8586468696594238,
+            "length": 256,
+            "outcome": 0,
+            "return": 0.13277308642864227
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "a8faa433cc48ef415956aac5ce59660163bcc4561d2ab58abda5ddfe1d157a17"
+        },
+        "edited": {
+          "episodes": 1024,
+          "counts": {
+            "timeout": 0,
+            "success": 0,
+            "red": 1024,
+            "invalid": 0
+          },
+          "success_rate": 0.0,
+          "mean_return": -0.7775142050813884,
+          "mean_length": 31.9306640625,
+          "greedy": {
+            "body_x": 1.621281385421753,
+            "green_x": 1.4192675352096558,
+            "length": 32,
+            "outcome": 2,
+            "return": -0.777719259262085
+          },
+          "success_wilson95": [
+            0.0,
+            0.003737540881785676
+          ],
+          "episodes_sha256": "191c4ae3a63ee4a51fab0e94fd4302d2f5b50a6071572ae4064be858426f9319"
+        }
+      },
+      "paired_success_difference": 0,
+      "paired_se": 0.0,
+      "paired_approx95": null,
+      "paired_interval_note": "Normal approximation; no interval reported for zero empirical variance. See arm-wise Wilson intervals; all observed differences zero does not prove a zero population effect.",
+      "scope": "Fixed-network paired episode uncertainty; not across-editor confidence; author RNG wrapper unavailable"
+    }
+  ],
+  "independent_edited_episode_records": 9216,
+  "evaluation_arm_episode_records": 24576,
+  "episode_count_note": "Repeated original-policy rollouts share seeds and are correlated.",
+  "limitations": [
+    "Reconstructed wrapper and RNG",
+    "Three editor samples",
+    "Wilson intervals concern fixed policies",
+    "Gravity variation does not guarantee solvability"
+  ]
+}
